@@ -22,3 +22,16 @@ All information is transfered in a semi-digital form, which means all visible da
 | 11          |  0.96 V  |
 
 The bits of multiple sample points can be joined to form a longer digital number (high bits first) that then represents the color of a single pixel. For example, the Commodore 64 has 16 colors that can be encoded with 2 samples. The specifics of the encoding depends on the machine and is described in its own subpage.
+
+## Wiring up the RGBtoHDMI
+To connect the LumaCode to the an RGBtoHDMI upscaler with 6-pin analog input, you need the adapter cable that converts RCA to 6-pin female IDC. Note that pre-existing RCA adapter cables will not work, as this new one has the input signal connected to both the G and the SYNC pins. This is needed to allow the RGBtoHDMI to distinguish between 4 luma levels. In contrast it is perfectly OK to use this new cable for other mono computers, as there the SYNC input is ignored anyway.
+
+![lumacode_cable](https://user-images.githubusercontent.com/10912724/230657971-31974b34-f0a3-4be8-a695-9c606a44999f.jpg)
+
+More details on the RGBtoHDMI project itself can be found at: https://github.com/hoglet67/RGBtoHDMI/wiki
+
+## Where to buy
+I sell my own designs and related stuff via Tindie. Please check [my store](https://www.tindie.com/stores/c0pperdragon/) for availability of boards and accessories. 
+
+There are also other people building and selling RGBtoHDMI related parts, that may have some LumaCode mod kits
+in stock as well. Have a look at the [distributor list](https://github.com/hoglet67/RGBtoHDMI/wiki/Assembled-boards-for-sale).
