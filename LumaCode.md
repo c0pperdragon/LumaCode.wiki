@@ -12,12 +12,12 @@ The signal closely resembles a standard compositive video signal with the same 7
 
 All information is transfered in a semi-digital form, which means all visible data is encoded using 4 different voltage levels. A 5th level is used for the sync signal. With 4 different levels, 2 bits of information can be transfered at each sample point.
 
-+-------------+----------+
+| bit pattern | voltage  |
+| ----------- | -------- |
 | Sync tip    |  0.00 V  |
 | 00          |  0.31 V  |
 | 01          |  0.53 V  |
 | 10          |  0.74 V  |
 | 11          |  0.96 V  |
-+-------------+----------+
 
 The bits of multiple sample points can be joined to form a longer digital number (high bits first) that then represents the color of a single pixel. For example, the Commodore 64 has 16 colors that can be encoded with 2 samples. The specifics of the encoding depends on the machine and is described in its own subpage.
