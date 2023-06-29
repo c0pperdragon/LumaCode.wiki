@@ -1,6 +1,6 @@
 ## Overview 
 
-LumaCode is an interface standard for transfering digital video data from retro computers. Its main application is to be used for machines that do not already expose the video signal in a digitally usable form. Because of its simplicity, the necessary hardware to generate the LumaCode signal for a specific machine can made quite cheaply. The main effort to translate this signal to something to be used for an actual monitor or TV can then be done by an external upscaler. This upscaler is probably more expensive but can be shared by multiple retro computers.
+LumaCode is an interface standard for transfering digital video data from retro computers. Its main application is to be used for machines that do not already expose the video signal in a digitally usable form. Because of its simplicity, the necessary hardware to generate the LumaCode signal for a specific machine can be made quite cheaply. The main effort to translate this signal to something to be used for an actual monitor or TV can then be done by an external upscaler. This upscaler is probably more expensive but can be shared by multiple retro computers.
 
 ## Mechanical interface
 
@@ -8,7 +8,7 @@ Machines supporting LumaCode output provide a standard RCA (a.k.a. Cinch) jack s
 
 ## Electrical interface
 
-The signal closely resembles a standard compositive video signal with the same 75ohm termination required at the receiver. For this reason it is possible to just plug it into any TV that has a SDTV input jack. The image will then show some grayscale pattern rougly resembling the original picture. 
+The signal closely resembles a standard compositive video signal with the same 75ohm termination required at the receiver. For this reason it is possible to just plug it into any TV that has a SDTV input jack. The image will then show some grayscale pattern rougly resembling the original picture. This is usefull to get a quick check if the device is working.
 Output impedance is specified as 75 ohm and with a matching 75 ohm termination at the receiver, it will directly see the specified voltages (everything is DC coupled).
 
 All information is transfered in a semi-digital form, which means all visible data is encoded using 4 different voltage levels. A 5th level is used for the sync signal. With 4 different levels, 2 bits of information can be transfered at each sample point.
@@ -21,12 +21,13 @@ All information is transfered in a semi-digital form, which means all visible da
 | 10          |  0.74 V  |
 | 11          |  0.96 V  |
 
-The bits of multiple sample points can be joined to form a longer digital number (high bits first) that then represents the color of a single pixel. For example, the Commodore 64 has 16 colors that can be encoded with 2 samples. The specifics of the encoding depends on the machine and is described in its own subpage.
+The bits of multiple sample points can be joined (high bits first) to form a longer digital number that then represents the color of a single pixel. For example, the Commodore 64 has 16 colors that can be encoded with 2 samples. The specifics of the encoding depends on the machine and is described in its own subpage.
 
 ## Wiring up the RGBtoHDMI
-To connect the LumaCode to the an RGBtoHDMI upscaler with 6-pin analog input, you need the adapter cable that converts RCA to 6-pin female IDC. Note that pre-existing RCA adapter cables will not work, as this new one has the input signal connected to both the G and the SYNC pins. This is needed to allow the RGBtoHDMI to distinguish between 4 luma levels. In contrast it is perfectly OK to use this new cable for other mono computers, as there the SYNC input is ignored anyway.
+To connect the LumaCode to the an RGBtoHDMI upscaler with 6-pin analog input, you need an 
+adapter cable that converts RCA to 6-pin female IDC. Note that pre-existing RCA adapter cables will not work, as this new one has the input signal connected to both the G and the SYNC pins. This is needed to allow the RGBtoHDMI to distinguish between 4 luma levels. In contrast it is perfectly OK to use this new cable for other mono computers, as there the SYNC input is ignored anyway.
 
-![lumacode_cable](https://user-images.githubusercontent.com/10912724/230657971-31974b34-f0a3-4be8-a695-9c606a44999f.jpg)
+Another option is the "RGBtoHDMI Mono & LumaCode" that is a variant of the RGBtoHDMI that already contains an integrated cable. 
 
 More details on the RGBtoHDMI project itself can be found at: https://github.com/hoglet67/RGBtoHDMI/wiki
 
