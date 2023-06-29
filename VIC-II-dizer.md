@@ -47,13 +47,6 @@ need a slightly different mounting style (see below).
 For the smaller RF can, remove the insulation from one of the clips (on the "lum" wire) and attach it to the part of the wire that is still connected to the RF output contact. Use some tape or other plastic to insulate the clip from other metal parts. If the clip does still not fit, you can cut away the plastic handle of the switch underneath.
 ![tightclips](https://user-images.githubusercontent.com/10912724/231173672-568d92e7-cb57-4b01-9cda-1a029f0cd66c.jpg)
 
-## Wiring up the RGBtoHDMI
-To further connect the RF output port to the RGBtoHDMI, you need the adapter cable that converts RCA to 6-pin female IDC necessary for the RGBtoHDMI analog input. Note that pre-existing RCA adapter cables will not work, as this new one has the input signal connected to both the G and the SYNC pins. This is needed to allow the RGBtoHDMI to distinguish between 4 luma levels. In contrast it is perfectly OK to use this new cable for other mono computers, as there the SYNC input is ignored anyway.
-
-![lumacode_cable](https://user-images.githubusercontent.com/10912724/230657971-31974b34-f0a3-4be8-a695-9c606a44999f.jpg)
-
-More details on the RGBtoHDMI project itself can be found at: https://github.com/hoglet67/RGBtoHDMI/wiki
-
 ## Theory of operation
 
 The mod board passively listens to the digital data that is transfered between the VIC-II and the other components of the C64. From this digital information, an FPGA can reconstruct the exact pixel colors that the VIC-II is intended to display. The colors are then encoded in a specific form into a single signal on its output pin. This pin can be connected to the upscaler through suitable cabling. Ideally, you would re-purpose the largely obsolete RF jack for this.
