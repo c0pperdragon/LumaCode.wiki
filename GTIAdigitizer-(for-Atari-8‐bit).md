@@ -9,7 +9,7 @@ The kit consists of the board that sits under the GTIA chip, and a cable with al
 
 ## Installation
 After removing the GTIA chip, insert the mod board in its socket and put the GTIA on top.
-![Atari_1](https://github.com/c0pperdragon/LumaCode/assets/10912724/6d1f7ac8-db19-450-83f3-6d8817bc8a16)
+![Atari_1](https://github.com/c0pperdragon/LumaCode/assets/10912724/7bfbd051-a71d-4f71-8f55-16399ec3fa58)
 
 Use the cable to attach it to the RCA jack of the obsolete RF output port. You will need to first cut the internal connection from the RF modulator to the jack. When directly using the clips for a solderless install, you may have to leave the lid of the RF can open. When you have the tools for soldering, you should directly solder the wires to the jack. 
  
