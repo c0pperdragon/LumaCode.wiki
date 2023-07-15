@@ -13,4 +13,4 @@ In the case your VIC is directly soldered to the board, you need to unsolder it 
 
 Drill a hole in the case in some convenient spot for the RCA jack and install the jack and connect the cables.
 
-![IMG_20230711_171423_5](https://github.com/c0pperdragon/LumaCode/assets/10912724/1cff7b6c-4352-4a3b-9683-95805ed87fc1)
+![IMG_20230711_171337_0](https://github.com/c0pperdragon/LumaCode/assets/10912724/cba72955-0f4c-42e6-bb2c-2897f75ed3b3)
