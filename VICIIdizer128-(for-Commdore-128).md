@@ -1,0 +1,8 @@
+A modification board for the Commodore 128 computer. It allows to extract the video signal in a semi-digital form to be further processed and upscaled to get pixel-perfect HDMI.
+
+It is electrically identical to the board for the C64, but has a different form to fit the VIC-IIe which has 48 pins instead of the 40 pins of the VIC-II.
+![VICIIdizer128_top](https://github.com/c0pperdragon/LumaCode/assets/10912724/35e118e8-688b-4e12-9c07-69902af9f450)
+
+## Content of the mod kit
+![VICIIdizer128_kit](https://github.com/c0pperdragon/LumaCode/assets/10912724/e0943f57-b458-48a2-818d-a7462a4aa401)
+The kit consists of the board itself and cables to wire up the signal to a re-purposed RF output jack.
