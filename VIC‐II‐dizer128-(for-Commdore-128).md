@@ -11,4 +11,6 @@ The kit consists of the board itself and cables to wire up the signal to a re-pu
 
 ## Installation 
 
-The installation process is basically identical as for the C64 on a "short board", which has the smaller RF modulator. 
+The installation process is basically identical as for the 
+[C64](https://github.com/c0pperdragon/LumaCode/wiki/VIC-II-dizer-(for-the-C64-computer)#alternative-mounting-of-the-lum-wire)
+ on a "short board", which has the smaller RF modulator. 
