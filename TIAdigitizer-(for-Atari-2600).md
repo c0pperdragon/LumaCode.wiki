@@ -23,3 +23,10 @@ In my installation, the ports are colored as follows:
 * Yellow = Composite Video
 * Red = Audio
 * Black = LumaCode
+
+## PAL or NTSC
+
+Originally the Atari 2600 can play cartridges that are intended for a different TV standard then what the actual machine is built for. This did result in a non-standard output video signal that a TV may or may not accept. In any case the colors will look completely wrong.
+
+The TIAdigitizer will work for any combination of PAL/NTSC machines and cartridges. The LumaCode signal only contains the logical color numbers, so the actual coloring is done by the upscaler (for example the RGBtoHDMI). By detecting the presence of a 50Hz or 60Hz signal, the upcaler can detect which type of game cartridge is running and can show the colors in the way it was intended by the game developer.
+ 
