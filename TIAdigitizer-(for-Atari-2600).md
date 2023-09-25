@@ -14,6 +14,8 @@ After taking apart the Atari 2600 to get to the TIA (the chip responsible to gen
 Then find a way to bring the attached cable to a convenient spot on the case. This may be a bit fiddly when the main board enclosed in a massive RF shielding, but there are always some slits to bring the cable through.
 For ease of installation, the cable can be temporarily detached from the RCA jack so you can fit it into a hole in the case without having to solder anything.
 
+## Audio
+
 For a complete solution you also need to take care of the audio which is originally transmitted together with the video signal through the RF cable. This is not part of this mod, as there a many resources available on how to replace the RF output with composite video & audio. Providing composite video as a fallback solution is a good idea anyway, in my opinion.
  
 ![ports](https://github.com/c0pperdragon/LumaCode/assets/10912724/85070978-df19-478b-b2a3-aff6c3c5be15)
