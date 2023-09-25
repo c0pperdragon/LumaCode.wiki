@@ -16,7 +16,7 @@ For ease of installation, the cable can be temporarily detached from the RCA jac
 
 ## Audio
 
-For a complete solution you also need to take care of the audio which is originally transmitted together with the video signal through the RF cable. This is not part of this mod, as there a many resources available on how to replace the RF output with composite video & audio. Providing composite video as a fallback solution is a good idea anyway, in my opinion.
+For a complete solution you also need to take care of the audio signal which is originally transmitted together with the video signal through the RF cable. This is not part of this mod, as there a many resources available on how to replace the RF output with composite video & audio. Providing composite video as a fallback solution is a good idea anyway, in my opinion.
  
 ![ports](https://github.com/c0pperdragon/LumaCode/assets/10912724/85070978-df19-478b-b2a3-aff6c3c5be15)
 In my installation, the ports are colored as follows: 
