@@ -4,7 +4,20 @@ The TIAdigitizer is a small add-on board that can be installed into an Atari 260
 
 ## Mod kit contents
 
-The mod kit comes with a 2-lead wire and an RCA jack for lumacode output that can be mounted to the case. Everything is designed for a solder-less install. You will need to drill a hole in the case, tough.
+The mod kit comes with a 2-lead wire and an RCA jack for lumacode output that can be mounted to the case. Everything is designed for a solder-less install. You will need to drill a hole in the case, though.
 
 ## Installation
 
+After taking apart the Atari 2600 to get to the TIA (the chip responsible to generate the graphics), you need to take the chip from the socket. Be careful to not bend any pins. Then insert the mod board (check orientation!) and put the TIA chip back on top.
+![installation](https://github.com/c0pperdragon/LumaCode/assets/10912724/f99e1cd0-440a-4bdd-82a7-6d198c65b125)
+
+Then find a way to bring the attached cable to a convenient spot on the case. This may be a bit fiddly when the main board enclosed in a massive RF shielding, but there are always some slits to bring the cable through.
+For ease of installation, the cable can be temporarily detached from the RCA jack so you can fit it into a hole in the case without having to solder anything.
+
+For a complete solution you also need to take care of the audio which is originally transmitted together with the video signal through the RF cable. This is not part of this mod, as there a many resources available on how to replace the RF output with composite video & audio. Providing composite video as a fallback solution is a good idea anyway, in my opinion.
+ 
+![ports](https://github.com/c0pperdragon/LumaCode/assets/10912724/85070978-df19-478b-b2a3-aff6c3c5be15)
+In my installation, the ports are colored as follows: 
+* Yellow = Composite Video
+* Red = Audio
+* Black = LumaCode
