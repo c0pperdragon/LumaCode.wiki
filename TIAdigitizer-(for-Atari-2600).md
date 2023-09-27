@@ -5,6 +5,7 @@ The TIAdigitizer is a small add-on board that can be installed into an Atari 260
 ## Mod kit contents
 
 The mod kit comes with a 2-lead wire and an RCA jack for lumacode output that can be mounted to the case. Everything is designed for a solder-less install. You will need to drill a hole in the case, though.
+![TIAdigitizer](https://github.com/c0pperdragon/LumaCode/assets/10912724/cbd9e3a6-e39c-4db2-8a27-92aa1d4a0d98)
 
 ## Installation
 
