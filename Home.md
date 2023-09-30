@@ -1,6 +1,4 @@
-{{col-begin}}:
-![lumacode_logo](https://github.com/c0pperdragon/LumaCode/assets/10912724/427d87c9-6864-4c0d-9874-e8efc09f2ee6)
-{{col-break}}:
+![lumacode_logo](https://github.com/c0pperdragon/LumaCode/assets/10912724/427d87c9-6864-4c0d-9874-e8efc09f2ee6 =100x100)
 ## LumaCode
 
 * [Overview](Overview)
@@ -9,4 +7,4 @@
 * [VIC-II-dizer (for C64)](VIC-II-dizer-(for-the-C64-computer))
 * [VICIIdizer128 (for C128)](VICIIdizer128-(for-the-C128))
 * [VIC20digitizer (for VIC 20)](VIC20digitizer-(for-VIC-20))
-{{col-end}}:
+
