@@ -2,7 +2,7 @@
 <table><tr><td>
 <img src="https://github.com/c0pperdragon/LumaCode/assets/10912724/427d87c9-6864-4c0d-9874-e8efc09f2ee6 =100x100" width="200" height="200" />
 </td><td>
-##
+### Table of content
 * [Overview](Overview)
 * [GTIAdigitizer (for Atari 8-bit)](GTIAdigitizer-(for-Atari-8bit))
 * [TIAdigitizer (for Atari 2600)](TIAdigitizer-(for-Atari-2600))
