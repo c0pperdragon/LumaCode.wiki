@@ -1,4 +1,5 @@
-![lumacode_logo](https://github.com/c0pperdragon/LumaCode/assets/10912724/427d87c9-6864-4c0d-9874-e8efc09f2ee6 =100x100)
+<img src="https://github.com/c0pperdragon/LumaCode/assets/10912724/427d87c9-6864-4c0d-9874-e8efc09f2ee6 =100x100" width="200" height="200" />
+
 ## LumaCode
 
 * [Overview](Overview)
@@ -8,3 +9,4 @@
 * [VICIIdizer128 (for C128)](VICIIdizer128-(for-the-C128))
 * [VIC20digitizer (for VIC 20)](VIC20digitizer-(for-VIC-20))
 
+![lumacode_logo](https://github.com/c0pperdragon/LumaCode/assets/10912724/427d87c9-6864-4c0d-9874-e8efc09f2ee6 =100x100)
