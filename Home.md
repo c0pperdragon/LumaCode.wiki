@@ -2,10 +2,12 @@
 <table><tr><td>
 <img src="https://github.com/c0pperdragon/LumaCode/assets/10912724/427d87c9-6864-4c0d-9874-e8efc09f2ee6 =100x100" width="200" height="200" />
 </td><td>
+
 * [Overview](Overview)
 * [GTIAdigitizer (for Atari 8-bit)](GTIAdigitizer-(for-Atari-8bit))
 * [TIAdigitizer (for Atari 2600)](TIAdigitizer-(for-Atari-2600))
 * [VIC-II-dizer (for C64)](VIC-II-dizer-(for-the-C64-computer))
 * [VICIIdizer128 (for C128)](VICIIdizer128-(for-the-C128))
 * [VIC20digitizer (for VIC 20)](VIC20digitizer-(for-VIC-20))
+
 </td></tr></table>
