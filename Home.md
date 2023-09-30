@@ -1,4 +1,5 @@
 ## LumaCode
+![lumacode_logo](https://github.com/c0pperdragon/LumaCode/assets/10912724/427d87c9-6864-4c0d-9874-e8efc09f2ee6)
 
 * [Overview](Overview)
 * [GTIAdigitizer (for Atari 8-bit)](GTIAdigitizer-(for-Atari-8bit))
