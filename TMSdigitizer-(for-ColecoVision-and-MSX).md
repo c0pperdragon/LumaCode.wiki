@@ -10,6 +10,20 @@ The mod kit comes with a short length of 2-lead wire and an RCA jack for lumacod
 
 ## Installation in my Colecovision
 
+While it is not possible to give installation instructions for all possible machines (or even all ColecoVision variants), this is how I did the installation in my PAL machine.
+
+![Pins](https://github.com/c0pperdragon/LumaCode/assets/10912724/eaa18946-5798-4074-99c4-e15a78c11536)
+
+![mounted](https://github.com/c0pperdragon/LumaCode/assets/10912724/2dc88e54-61dc-431a-9ff7-e0cdfe995d5a)
+
+## Taking care of audio
+
+When your machine does not provide a dedicated audio signal besides what is provided in an RF signal, you may also want to do perform an Audio modification. As this is not in the scope of this instruction, I will just show I arrange the external connectors to provide the folling signals:
+* Audio (red)
+* Composite Video as a fallback option yellow) 
+* Lumacode (black)
+
+![connectors](https://github.com/c0pperdragon/LumaCode/assets/10912724/4f50708c-cf18-4d1a-bd86-26a6a7e0b805)
 
 ## Details on color encoding
 
