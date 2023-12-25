@@ -1,0 +1,35 @@
+The TMSdigitizer is a small add-on board that can be installed into any machine that uses a TMS9918A/TMS9928A/TMS9929A graphics chip to produce a Lumacode signal. This signal contains all the information of the video screen in a semi-digital form that can be losslessly processed. In conjunction with an RGBtoHDMI upscaler or some other compatible device, this will create a pixel-perfect display.
+
+![donkeykong](https://github.com/c0pperdragon/LumaCode/assets/10912724/381b642c-f30d-473d-bb93-be3305d43500)
+
+## Mod kit contents
+
+The mod kit comes with a short length of 2-lead wire and an RCA jack for lumacode output that can be mounted to the case. Because there are many different machines where this mod can be installed in, you will need to use your own judgment how to install the provided parts.
+
+![kit](https://github.com/c0pperdragon/LumaCode/assets/10912724/ebb334c2-0b72-4f5e-a757-36449f83a053)
+
+## Installation in my Colecovision
+
+
+## Details on color encoding
+
+When connecting the new "lumacode" signal to a normal composite or mono video monitor or TV, you will get a grayscale picture where instead of each original pixel, you get two sub-pixels in one of 4 gray levels. I designed the encoding in a way that the average luminance of both sub-pixels roughly resembles the luminance of the original picture.
+
+first half-pixel | second half-pixel | ColecoVision color | color name | average luminance
+-- | -- | -- | -- | --
+0 | 0 | 0 | transparent | 0
+0 | 1 | 4 | dark blue | 0,166666667
+0 | 2 | 8 | medium red | 0,333333333
+0 | 3 | 9 | light red | 0,5
+1 | 0 | 1 | black | 0,166666667
+1 | 1 | 6 | dark red | 0,333333333
+1 | 2 | 5 | light blue | 0,5
+1 | 3 | 7 | cyan | 0,666666667
+2 | 0 | 12 | dark green | 0,333333333
+2 | 1 | 2 | medium green | 0,5
+2 | 2 | 3 | light red | 0,666666667
+2 | 3 | 14 | gray | 0,833333333
+3 | 0 | 13 | magenta | 0,5
+3 | 1 | 10 | dark yellow | 0,666666667
+3 | 2 | 11 | light yellow| 0,833333333
+3 | 3 | 15 | white | 1
