@@ -21,7 +21,7 @@ Soldering the connector pins to the underside of the main board is quite fiddly,
 
 ## Taking care of audio
 
-When your machine does not provide a dedicated audio signal besides what is provided in an RF outut, you may also want to do perform an audio modification. As this is not in the scope of this instruction, I will just show how I arrange the external connectors to provide the following signals:
+When your machine does not provide a dedicated audio signal besides what is provided in an RF output, you may also want to perform an audio modification. As this is not in the scope of this instruction, I will just show how I arrange the external connectors to provide the following signals:
 * Composite video as a fallback option (yellow) 
 * Audio (red)
 * Lumacode (black)
