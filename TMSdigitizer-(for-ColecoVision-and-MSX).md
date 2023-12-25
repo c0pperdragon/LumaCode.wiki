@@ -12,10 +12,10 @@ The mod kit comes with a short length of 2-lead wire and an RCA jack for lumacod
 
 While it is not possible to give installation instructions for all possible machines (or even all ColecoVision variants), this is how I did the installation in my PAL machine.
 
-In my machine the graphic chip is directly soldered to the board and carries a massive heat sink. Because there is quite some space below the main board, I decided  to install the mod board on the underside. To do so, I used individual pins from an precision IC socket to create contact to the relevant pins in the mod board (which are marked on the underside by white triangles).
+In my machine the graphic chip is directly soldered to the board and carries a massive heat sink. Because there is quite some space below the main board, I decided  to install the mod board on the underside. To do so, I used individual pins from an precision IC socket to create contacts to the relevant pins in the mod board (which are marked on the underside by white triangles).
 ![Pins](https://github.com/c0pperdragon/LumaCode/assets/10912724/eaa18946-5798-4074-99c4-e15a78c11536)
 
-
+Soldering the connector pins to the underside of the main board is quite fiddly, but I succeeded in the end to get good contacts on all of the pins. The lumacode signal goes from the LUM and GND pins to the RCA jack mounted on the case. In my machine there is an unused plastic panel just big enough for three RCA jacks, so this is the perfect place to bring all signals out.
 
 ![mounted](https://github.com/c0pperdragon/LumaCode/assets/10912724/2dc88e54-61dc-431a-9ff7-e0cdfe995d5a)
 
