@@ -17,3 +17,26 @@ The provided output jack can be installed into the case by making only a half-ho
 Instead of using the extra RCA jack, you can also repurpose the original RF output jack to leave the computer unchanged at the outside (not shown here).
 
 ![RCA](https://github.com/c0pperdragon/LumaCode/assets/10912724/3818752f-959e-4808-aaec-725471f1b3fc)
+
+## Details on color encoding
+
+When connecting the new "lumacode" signal to a normal composite or mono video monitor or TV, you will get a grayscale picture where instead of each original pixel, you get two sub-pixels in one of 4 gray levels. I designed the encoding in a way that the average luminance of both sub-pixels roughly resembles the luminance of the original picture.
+
+first half-pixel | second half-pixel | ZX Spectrum color | color name | average luminance
+-- | -- | -- | -- | --
+0 | 0 | 0 | black | 0
+0 | 1 | 8 | black 2 | 0,166666667
+0 | 2 | 9 | light blue | 0,333333333
+0 | 3 | 3 | dark purple | 0,5
+1 | 0 | 1 | dark blue | 0,166666667
+1 | 1 | 2 | dark red | 0,333333333
+1 | 2 | 11 | light purple | 0,5
+1 | 3 | 5 | dark cyan | 0,666666667
+2 | 0 | 10 | light red | 0,333333333
+2 | 1 | 4 | dark green | 0,5
+2 | 2 | 13 | light cyan | 0,666666667
+2 | 3 | 14 | light yellow | 0,833333333
+3 | 0 | 12 | light green | 0,5
+3 | 1 | 6 | dark yellow | 0,666666667
+3 | 2 | 7 | gray | 0,833333333
+3 | 3 | 15 | white | 1
