@@ -3,7 +3,7 @@ LumaCode is an interface standard for transfering digital video data from retro 
 
 ## Mechanical interface
 
-Machines supporting LumaCode output provide a standard RCA (a.k.a. Cinch) jack somewhere on their exterior. In many cases this can be a re-purposed RF output jack which has become obsolete long ago anyway. In other cases an extra RCA jack needs to be added.
+Machines supporting LumaCode output provide a standard RCA (a.k.a. Cinch) jack somewhere on their exterior. In many cases this can be a re-purposed RF output jack which has become obsolete long ago anyway. In other cases an extra RCA jack needs to be added. I strongly recommend to use the color black to denote Lumacode whenever possible.
 
 ## Electrical interface
 
@@ -24,7 +24,7 @@ The bits of multiple sample points can be joined (high bits first) to form a lon
 
 ## Hardware design considerations
 
-I specifically designed this interface and all modification boards for ease of installation. So everything I build can be installed and wired up without soldering. Some cutting of wires may be required but nothing that requires specialized tools or knowledge.
+I specifically designed this interface and all modification boards for ease of installation. So most things I build can be installed and wired up without soldering. Some cutting of wires may be required but nothing that requires specialized tools or knowledge. In the few cases where it was not possible in any other way, soldering is actually required. But there I tried to keep the necessary skill level as low as possible.
 
 ## Wiring up the RGBtoHDMI
 To connect the LumaCode to an RGBtoHDMI upscaler with 6-pin analog input, you need an 
