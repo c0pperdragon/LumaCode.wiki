@@ -10,7 +10,7 @@ The mod kit comes with a short length of 2-lead wire and an RCA jack for lumacod
 
 ## Installation
 
-The mod board needs to be installed on the underside of the ZX Spectrum main board with indivdual wires from some of the solder poins of the ULA socket to the corresponding solder pads on the mod board. The two pads denoted GND and LUM provide the lumacode signal that needs to be wired up to the output jack (GND goes to te outer shielding, LUM to the inner wire). 
+The mod board needs to be installed on the underside of the ZX Spectrum main board with indivdual wires from some of the solder poins of the ULA socket to the corresponding solder pads on the mod board. This can be done easiest by using a longer wire that is cut after soldering each of the connections. The two pads denoted GND and LUM provide the lumacode signal that needs to be wired up to the output jack (GND goes to te outer shielding, LUM to the inner wire). 
 
 ![installation](https://github.com/c0pperdragon/LumaCode/assets/10912724/6f29174d-c6c1-4b68-8259-2487a280758d)
 
