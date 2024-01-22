@@ -5,6 +5,8 @@ The TMSdigitizer is a small add-on board that can be installed into any machine 
 ## Mod kit contents
 
 The mod kit comes with a short length of 2-lead wire and an RCA jack for lumacode output that can be mounted to the case. Because there are many different machines where this mod can be installed in, you will need to use your own judgment how to install the provided parts.
+There already is a very detailed description from Ian of his installation in a 
+![TI99/4a](https://github.com/c0pperdragon/LumaCode/issues/13#issuecomment-1902838176)
 
 ![kit](https://github.com/c0pperdragon/LumaCode/assets/10912724/ebb334c2-0b72-4f5e-a757-36449f83a053)
 
