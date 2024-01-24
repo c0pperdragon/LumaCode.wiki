@@ -2,8 +2,6 @@ The VIC20digitizer is a small modification board for the VIC 20 home computer. I
 
 ![capture28](https://github.com/c0pperdragon/LumaCode/assets/10912724/d610e4e4-ec85-4fff-887e-81633f3ef8ae)
 
-So far, only the PAL variant of the VIC is supported. When I get NTSC working as well, I will put up assembled boards for general sale. 
-
 ## Installation
 
 Remove the VIC chip from its socket, insert the mod board in the socket and put the VIC back on top. Take care to get the orientation of both parts right. Look at the notch to see how it needs to be orientated. 
