@@ -6,6 +6,7 @@
 
 ### Table of contents
 * [Overview](Overview)
+* [RGBtoHDMI](RGBtoHDMI-Mono-and-Lumacode)
 * [GTIAdigitizer (for Atari 8-bit)](GTIAdigitizer-(for-Atari-8bit))
 * [TIAdigitizer (for Atari 2600)](TIAdigitizer-(for-Atari-2600))
 * [TMSdigitizer (for ColecoVision and MSX)](TMSdigitizer-(for-ColecoVision-and-MSX))
