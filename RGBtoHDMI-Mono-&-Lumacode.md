@@ -1,0 +1,1 @@
+There is a specialized variant of the RGBtoHDMI that is best suited for Lumacode support.
