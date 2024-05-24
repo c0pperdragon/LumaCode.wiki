@@ -1,4 +1,5 @@
 The PPUdigitizer is a small modification board for the NES game console. It will passively listen to the data transfer and reconstruct the screen information in a semi-digital form that can be upscaled to pixel perfect HDMI.
+![mario](https://github.com/c0pperdragon/LumaCode/assets/10912724/da0327cd-5231-4f74-a596-80d5793987c0)
 
 ## Compatibility
 
