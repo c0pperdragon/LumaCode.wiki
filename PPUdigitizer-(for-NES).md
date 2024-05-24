@@ -33,8 +33,8 @@ Attach the two wires of the cable to the GND and LUM pads.
 
 ### Repurpose the RF connector
 
-As the RF modulator is largely obsolete by now, you can re-purpose its output jack for the lumacode signal. To do that cut the PCB traces around the contact for the inner connector. Cut the wires to the minimum size required to reach this position.
-Then solder the one wire coming from the LUM pad to point instead and solder the other wire to some nearby GND point. 
+As the RF modulator is largely obsolete by now, you can re-purpose its output jack for the Lumacode signal. To do that cut the PCB traces around the contact for the inner connector. Cut your wires to the minimum size required to reach this position.
+Then solder the one wire coming from the LUM pad to the point for the inner connector and solder the other wire to some nearby GND point. 
 
 ![rfmodulator](https://github.com/c0pperdragon/LumaCode/assets/10912724/806ed9cb-8e65-461c-929a-5736af332ece)
 
