@@ -47,7 +47,7 @@ A lesser known feature of the NES are the 3 color emphasis bits by which the pro
 This is the full encoding scheme:
  
 1. sample | 2. sample | 3. sample | raw index | NES color | emphasis 
---------- | --------- | --------- | --------- | --------- | ---------
+-- | -- | -- | -- | -- | --
 0         | 0         | 0         | 0         | black     | off
 0         | 0         | 1         | 1         | black     |   B 
 0         | 0         | 2         | 2         | black     |  G   
