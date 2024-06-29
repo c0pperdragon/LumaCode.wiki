@@ -12,3 +12,9 @@ In the case your VIC is directly soldered to the board, you need to unsolder it 
 Drill a hole in the case in some convenient spot for the RCA jack and install the jack and connect the cables.
 
 ![IMG_20230711_171337_0](https://github.com/c0pperdragon/LumaCode/assets/10912724/cba72955-0f4c-42e6-bb2c-2897f75ed3b3)
+
+## Details on color encoding
+
+The VIC20digitizer uses the exact same system for encoding its 16 colors as does the 
+[VICIIdizer](https://github.com/c0pperdragon/LumaCode/wiki/VIC-II-dizer-(for-the-C64-computer)#details-on-color-encoding).
+The same lumacode sample values map to the same color indizes as on the C64. The lower 8 colors also already look identical.
