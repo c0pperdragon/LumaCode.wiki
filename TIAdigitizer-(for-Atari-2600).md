@@ -30,4 +30,7 @@ In my installation, the ports are colored as follows:
 Originally the Atari 2600 can play cartridges that are intended for a different TV standard then what the actual machine is built for. This did result in a non-standard output video signal that a TV may or may not accept. In any case the colors will look completely wrong.
 
 The TIAdigitizer will work for any combination of PAL/NTSC machines and cartridges. The LumaCode signal only contains the logical color numbers, so the actual coloring is done by the upscaler (for example the RGBtoHDMI). By detecting the presence of a 50Hz or 60Hz signal, the upcaler can detect which type of game cartridge is running and can show the colors in the way it was intended by the game developer.
- 
+
+## Details of color encoding
+
+The Atari 2600 can show 128 different colors (16 hues of 8 luminances). This would need 7 bits per pixel to be transfered. But because lumacode will always transfer a multiple of 2 bits (each sample point can have 4 different values), one bit is basically wasted and the least significant bit is always 0. Overall encoding is straight-forward: 4 consecutive samples are combined to an 8-bit value (higher bits first) that directly represents the Atari color index.
