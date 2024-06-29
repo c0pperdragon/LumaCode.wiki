@@ -44,7 +44,7 @@ For every pixel of the NES, the Lumacode signal contains 3 samples. With 4 luma 
 
 A lesser known feature of the NES are the 3 color emphasis bits by which the programmer can additionally modify these colors by boosting either of the R,G,B channels. This emphasis bits are normally used to affect the whole screen so it is not necessary to transfer it on a per-pixel basis. Conveniently, several of the 64 colors indizes only show a black color, so these values can be used to modify the emphasis bits. The modified bits will be in effect until further modification.
 
-This is the full encoding scheme:
+This is the full encoding scheme. All colors signified as "black" are always black, regardles of the emphasis bits.
  
 sample 1 | sample 2 | sample 3 | raw index | NES color | emphasis 
 -- | -- | -- | -- | -- | --
@@ -69,7 +69,7 @@ sample 1 | sample 2 | sample 3 | raw index | NES color | emphasis
 1         | 0         | 2         | 18        | $0A       | unchanged
 1         | 0         | 3         | 19        | $0B       | unchanged
 1         | 1         | 0         | 20        | $0C       | unchanged
-1         | 1         | 1         | 21        | $0D       | unchanged
+1         | 1         | 1         | 21        | black     | unchanged
 1         | 1         | 2         | 22        | $10       | unchanged
 1         | 1         | 3         | 23        | $11       | unchanged
 1         | 2         | 0         | 24        | $12       | unchanged
@@ -83,7 +83,7 @@ sample 1 | sample 2 | sample 3 | raw index | NES color | emphasis
 2         | 0         | 0         | 32        | $1A       | unchanged
 2         | 0         | 1         | 33        | $1B       | unchanged
 2         | 0         | 2         | 34        | $1C       | unchanged
-2         | 0         | 3         | 35        | $1D       | unchanged
+2         | 0         | 3         | 35        | black     | unchanged
 2         | 1         | 0         | 36        | $20       | unchanged
 2         | 1         | 1         | 37        | $21       | unchanged
 2         | 1         | 2         | 38        | $22       | unchanged
