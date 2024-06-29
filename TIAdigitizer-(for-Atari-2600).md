@@ -33,4 +33,5 @@ The TIAdigitizer will work for any combination of PAL/NTSC machines and cartridg
 
 ## Details of color encoding
 
-The Atari 2600 can show 128 different colors (16 hues of 8 luminances). This would need 7 bits per pixel to be transfered. But because lumacode will always transfer a multiple of 2 bits (each sample point can have 4 different values), one bit is basically wasted and the least significant bit is always 0. Overall encoding is straight-forward: 4 consecutive samples are combined to an 8-bit value (higher bits first) that directly represents the Atari color index.
+The Atari 2600 can show 128 different colors (16 hues of 8 luminances). This would need 7 bits per pixel to be transfered. But because lumacode will always transfer a multiple of 2 bits (each sample point can have 4 different values), one bit would be wasted. Because the internal data bus aof the Atari allows setting 8 bits into each color register (even if the TIA itself can only use 7 of these), the TIAdigitizer uses a full range of 8 bits for each pixel. This might allow interesting expansions of the color space in the future, but until forther notice, all upscalers should just handle the least significant bit of being always 0.
+Overall encoding is straight-forward: 4 consecutive samples are combined to an 8-bit value (higher bits first) that directly represents the Atari color index.
