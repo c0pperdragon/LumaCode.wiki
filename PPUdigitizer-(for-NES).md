@@ -3,7 +3,7 @@ The PPUdigitizer is a small modification board for the NES game console. It will
 ![mario](https://github.com/c0pperdragon/LumaCode/assets/10912724/da0327cd-5231-4f74-a596-80d5793987c0)
 
 ## Compatibility
-The current release of the board only supports the PAL variant of the PPU. I will make an NTSC-compatible version as soon as I get hold of an actual NTSC NES.
+The current release of the board only supports the PAL variant of the PPU. I am already working in an NTSC-compatible version, but this will take a bit longer. The RP2C02 has some very strange quirks/bugs that I need to figure out.
 
 ## Mod kit contents
 The mod kit contains the FPGA board and a length of two-write cable to solder it to the RF output jack. 
