@@ -112,3 +112,9 @@ sample 1 | sample 2 | sample 3 | raw index | NES color | emphasis
 3         | 3         | 1         | 61        | $3B       | unchanged
 3         | 3         | 2         | 62        | $3C       | unchanged
 3         | 3         | 3         | 63        | $3D       | unchanged
+
+## RGBtoHDMI firmware
+
+For the moment, the support of the RGBtoHDMI for decoding this signal is in an early alpha stage. You can download an experimental firmware right here:
+[alpha_nes_support.zip](https://github.com/user-attachments/files/16216126/alpha_nes_support.zip)
+This software can not yet handle the (rarely used) color emphasize bits.
