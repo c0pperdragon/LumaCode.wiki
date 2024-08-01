@@ -116,5 +116,5 @@ sample 1 | sample 2 | sample 3 | raw index | NES color | emphasis
 ## RGBtoHDMI firmware
 
 For the moment, the support of the RGBtoHDMI for decoding this signal is in an early alpha stage. You can download an experimental firmware right here:
-[alpha_nes_support.zip](https://github.com/user-attachments/files/16216126/alpha_nes_support.zip)
+[alpha_nes_support_2024-08-01.zip](https://github.com/user-attachments/files/16455416/alpha_nes_support_2024-08-01.zip)
 This software can not yet handle the (rarely used) color emphasize bits.
