@@ -11,6 +11,12 @@ The kit consists of the board itself and cables to wire up the signal to a re-pu
 
 ## Installation 
 
-The installation process is basically identical as for the 
+The installation process is similar to the
 [C64](https://github.com/c0pperdragon/LumaCode/wiki/VIC-II-dizer-(for-the-C64-computer)#alternative-mounting-of-the-lum-wire)
  on a "short board", which has the smaller RF modulator. 
+
+### With board inserted
+![c128_installation_1](https://github.com/user-attachments/assets/50542673-2401-4778-b8ef-86c2aa91bc9c)
+
+### With heatsing and all closed up
+![c128_installation_2](https://github.com/user-attachments/assets/cff03109-0753-47a7-8155-4c3b2e6ccb10)
