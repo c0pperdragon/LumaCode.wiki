@@ -18,5 +18,5 @@ The installation process is similar to the
 ### With board inserted
 ![c128_installation_1](https://github.com/user-attachments/assets/50542673-2401-4778-b8ef-86c2aa91bc9c)
 
-### With heatsing and all closed up
+### With heatsink and VDC closed again
 ![c128_installation_2](https://github.com/user-attachments/assets/cff03109-0753-47a7-8155-4c3b2e6ccb10)
