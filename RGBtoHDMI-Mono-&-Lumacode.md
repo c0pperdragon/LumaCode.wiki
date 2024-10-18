@@ -16,3 +16,6 @@ These are the steps to get the RGBtoHDMI itself working when you already have a 
 8. In the rare case that there are visual glitches with the initial setup, you can use the "Sampling Menu" to tweak various voltages and timings. 
 
 Full documentation and instructions are found on the [RGBtoHDMI wiki](https://github.com/hoglet67/RGBtoHDMI/wiki).
+
+Note: For wiring up the variant of the RGBtoHDMI with the 6-pin analog input connector, please check these 
+[specific instructions](https://github.com/c0pperdragon/LumaCode/wiki/Overview#wiring-up-the-rgbtohdmi).
