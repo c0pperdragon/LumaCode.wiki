@@ -32,7 +32,7 @@ This machine is a very rare french variant of the 800XL which uses the equally r
 That means, it will hang over the left side of the FGTIA by 9 pins. This will bring its pins 30 - 40 in alignment 
 with pins 1 - 11 of the FGTIA. With the exception of pin 31, which is not connected, these pins later get the correct signal.
 3. On the other side, pins 8 - 11 of the GTIAdigitizer should be on top of FGTIA pins 37 - 40. These pins are not connected in 
-the GTIAdigitizer and are mainly used as mechanical stabilization.
+the GTIAdigitizer and are mainly used as mechanical stabilization and to bring signals up for later use.
 4. Solder the aforementioned pins to the FGTIA. Note that pins 1 - 7 of the GTIAdigitizer have been cut away and will not be soldered.
 5. On the top side of the GTIAdigtizer, forward some signals that are brought up from below through an internally unconnected pin.
 Solder wires between the top holes of these pins:
