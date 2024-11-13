@@ -31,7 +31,7 @@ Also care to identify the FGTIA correctly. It is labeled U20 and sits nearer to 
 1. Cut away the legs 1 - 7 of the GTIAdigitizer (counting always starts at the notch and goes counter-clockwise).  
 2. Place the GTIAdigitzer on top of the FGTIA so that it is rotated 180 degrees and its pin 30 sits on top of pin 1 of the FGTIA. 
 That means, it will hang over the left side of the FGTIA by 9 pins. This will bring its pins 30 - 40 in alignment 
-with pins 1 - 11 of the FGTIA. With the exception of pin 31, which is not connected, these pins later get the correct signal.
+with pins 1 - 11 of the FGTIA. With the exception of pin 31, which is not connected, these pins now already get the correct signals.
 3. On the other side, pins 8 - 11 of the GTIAdigitizer should be on top of FGTIA pins 37 - 40. These pins are not connected in 
 the GTIAdigitizer and are mainly used as mechanical stabilization and to bring signals up for later use.
 4. Solder the aforementioned pins to the FGTIA. Note that pins 1 - 7 of the GTIAdigitizer have been cut away and will not be soldered.
