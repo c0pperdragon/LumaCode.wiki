@@ -25,7 +25,8 @@ The Atari 8-bit computers can generate at total 256 colors: 16 hues, each of whi
 
 ## Installation in the special 800XL SECAM (Rose).
 
-This machine is a very rare french variant of the 800XL which uses the equally rare FGTIA chip. Unfortunately the pinout is very different from the regular GTIA/CTIA, so installation is more involved.  You will need to solder the GTIAdigitizer on top of the FGTIA, but in a pretty unusual way.
+This machine is a very rare [french variant](https://www.atari800xl.eu/hardware/computers/secam-atari-800xl.html)
+of the 800XL which uses the equally rare FGTIA chip. Unfortunately the pinout is very different from the regular GTIA/CTIA, so installation is more involved.  You will need to solder the GTIAdigitizer on top of the FGTIA, but in a pretty unusual way.
 Also care to identify the FGTIA correctly. It is labeled U20 and sits nearer to the center of the main board than usual.
 
 1. Cut away the legs 1 - 7 of the GTIAdigitizer (counting always starts at the notch and goes counter-clockwise).  
