@@ -43,7 +43,7 @@ Signal | GTIAdigitizer | GTIAdigitizer
 --     | --            | --   
 GND    | 11            | 3
 HALT   | 31            | 26
-FO0    | 0             | 29
+FO0    | 10            | 29
 
 6. The remaining signals need to be wired directly from the FGTIA below to the GTIAdigitizer above. 
 Take care to not mix up the pin numbering, as the orientation of the two components is different now. Use this wiring table:
