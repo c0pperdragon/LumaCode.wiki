@@ -3,7 +3,7 @@ The PPUdigitizer is a small modification board for the NES game console. It will
 ![mario](https://github.com/c0pperdragon/LumaCode/assets/10912724/da0327cd-5231-4f74-a596-80d5793987c0)
 
 ## Compatibility
-The current release of the board only supports the PAL variant of the PPU. I am already working in an NTSC-compatible version, but this will take a bit longer. The RP2C02 has some very strange quirks/bugs that I need to figure out.
+The current release of the board supports the PAL variants of the PPU, as well as most NTSC variants. NTSC support was developed and tested with the most common 2C02G. When the board detects NTSC, it assumes this PPU type and expects some very specific (buggy) behaviour. In case of other NTSC variants, where this behaviour is different (not buggy anymore), some visual glitches may appear. I expect this to happen for example in the game Bubble Bobble when more than 4 objects (players, enemies, bubbles) are on the same horizontal line. 
 
 ## Mod kit contents
 The mod kit contains the FPGA board and a length of two-write cable to solder it to the RF output jack. 
