@@ -36,7 +36,7 @@ that is a variant of the RGBtoHDMI that already comes with an integrated or prov
 More details on the RGBtoHDMI project itself can be found at: https://github.com/hoglet67/RGBtoHDMI/wiki
 
 ## Where to buy
-I sell my own designs and related stuff via Tindie. Please check [my store](https://www.tindie.com/stores/c0pperdragon/) for availability of boards and accessories. 
+I sell my own designs and related stuff via [Tindie](https://www.tindie.com/stores/c0pperdragon/) and my [own store](https://c0pperdragon.com).
 
 There are also other people building and selling RGBtoHDMI related parts, that may have some LumaCode mod kits
 in stock as well. Have a look at the [distributor list](https://github.com/hoglet67/RGBtoHDMI/wiki/Assembled-boards-for-sale).
