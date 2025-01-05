@@ -6,7 +6,8 @@ This is a specialized RGBtoHDMI board that is best suited for Lumacode support. 
 
 These are the steps to get the RGBtoHDMI itself working when you already have a Lumacode-modded machine or a machine with mono output (installation for those are handled on their respective documentation pages).
 
-1. Download and install the latest [software relase](https://github.com/hoglet67/RGBtoHDMI/releases). Installation is done by simply unpacking all the files on a FAT32-formatted microSDcard and putting this into the Pi.
+1. Download and install the latest [software relase](https://github.com/hoglet67/RGBtoHDMI/releases). Installation is done by simply unpacking all the files on a FAT32-formatted microSDcard and putting this into the Pi. For the latest features you can also try to use the newest 
+[beta release](https://github.com/IanSB/RGBtoHDMI/releases).
 2. Put the RGBtoHDMI board on the 40-pin connector of the Raspberry Pi.
 3. Connect a USB power supply and a monitor/TV with a miniHDMI cable to the Pi.
 4. Connect your retro machine to the RGBtoHDMI with the provided RCA cable.
