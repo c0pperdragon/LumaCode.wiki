@@ -2,7 +2,7 @@ This board can be installed into a vintage Philips Videopac G7000 game console t
 lumacode signal can be processed with a compatible upscaler to deliver a pixel-perfext HDMI display.
 
 The circuitry is quite simple as all video information is available in digitual form, so all that is needed is to serialize the
-4-bit color information to lumacode which can be done with a flip-flip and a multiplexer.
+4-bit color information to lumacode which can be done with a flip-flop and a multiplexer.
  
 ![G700digitizer](https://github.com/user-attachments/assets/fcc1604a-27c1-4ac1-943d-6ffe6cb374b1)
 
