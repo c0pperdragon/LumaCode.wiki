@@ -7,6 +7,7 @@
 ### Table of contents
 * [Overview](Overview)
 * [RGBtoHDMI](RGBtoHDMI-Mono-&-Lumacode)
+* [G7000digitizer](G7000digitizer)
 * [GTIAdigitizer (for Atari 8-bit)](GTIAdigitizer-(for-Atari-8bit))
 * [PPUdigitizer (for NES)](PPUdigitizer-(for-NES))
 * [TIAdigitizer (for Atari 2600)](TIAdigitizer-(for-Atari-2600))
