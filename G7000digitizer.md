@@ -12,9 +12,9 @@ This is the backside of the main board where the mod board is installed to. As t
 an A/V mod is a good option in any case even when no G7000digitizer is installed. There are quite some resources available online how to do this,
 as this is beyond the scope of this documentation.
 
-## Installation details
-
 ![Main board](https://github.com/user-attachments/assets/0f11464b-c815-4b5c-8e59-190f16575408)
+
+## Installation details
 
 To keep the installation simple, it is easiest to leave the main board in place. You then need to determine where the main video IC is located, so you can solder the mod board to its underside. I don't know how consistent the board layout is between different revisions.  In any case it must be a 24-pin IC and probably located near the RF modulator. The mod board denotes pin 1 and the other pins are numbered in clockwise order (because it is mounted to the underside). To check if you have the correct IC and orientation, see that pin 14 is GND, pin 28 is +5V and pin 1 is CLK (which will show on a multimeter as a voltage somewhere in between). Solder the contacts of the mod board marked with white boxes to the main board. 
 
