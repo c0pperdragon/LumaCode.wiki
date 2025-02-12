@@ -25,7 +25,7 @@ Put the holes at the sides of the PPUdigitizer over the corresponding solder poi
 ![placement](https://github.com/c0pperdragon/LumaCode/assets/10912724/9ec50524-508f-4f9a-ba2b-e4fac7cfd404)
 
 ### Soldering
-Fill the holes with as much solder needed to make good contact. You don't need to solder the points that are inside the white rectangle markings (but it does not hurt if you do).   
+Fill the holes with as much solder needed to make good contact. You don't need to solder all the points. In the first board revision, those points are marked with white rectangles. Later revisions (the ones with a larger central chip) show all points with rectangles that do need to be soldered. If you are unsure, just solder everything.
 
 Attach the two wires of the cable to the GND and LUM pads.
 
