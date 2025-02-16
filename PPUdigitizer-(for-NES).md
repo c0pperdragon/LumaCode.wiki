@@ -38,6 +38,11 @@ Then solder the one wire coming from the LUM pad to the point for the inner conn
 
 ![rfmodulator](https://github.com/c0pperdragon/LumaCode/assets/10912724/806ed9cb-8e65-461c-929a-5736af332ece)
 
+### Alternative way of install
+If you prefer a solution where the PPUdigitzer can be removed again more easily, you can watch  
+[Adrian Black's video](https://www.youtube.com/watch?v=w2LMjfoVHtE) on this topic. But here the installation process is more difficult as it
+requires desoldering the PPU first.
+
 ## Details on color encoding
 
 For every pixel of the NES, the Lumacode signal contains 3 samples. With 4 luma levels per sample this gives 64 possible combinations that repesent an index in the NES palette. 
