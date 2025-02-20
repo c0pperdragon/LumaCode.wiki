@@ -10,6 +10,12 @@ There already is a very detailed description from Ian of his installation in a
 
 ![kit](https://github.com/c0pperdragon/LumaCode/assets/10912724/ebb334c2-0b72-4f5e-a757-36449f83a053)
 
+## General hints for installation
+
+Best option is of course to put the TMSdigitizer between the TMS chip and its socket if this is possible in your machine. When your chip is not socketed to begin with and you don't have the equipment or skill to desolder it, you are not yet out of luck. When there is no heat-sink on the chip and it also does not get hot during operation, you may piggyback a 40-pin machined socket (as sold on my store) to it. After bending the pins out a little it should fit with a bit of presure and you can solder the pins to the TMS chip. Insert the TMSdigitizer to this socket.
+
+In any case, you need to solder wires to the LUM and GND output holes and bring the signal to the outside of your machine. I recommend using a black RCA jack for this, as it is my recommended color for lumacode signal plugs and sockets.
+
 ## Installation in my ColecoVision
 
 While it is not possible to give installation instructions for all possible machines (or even all ColecoVision variants), this is how I did the installation in my PAL machine.
