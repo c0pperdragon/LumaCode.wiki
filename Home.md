@@ -10,6 +10,7 @@
 * [G7000digitizer](G7000digitizer)
 * [GTIAdigitizer (for Atari 8-bit)](GTIAdigitizer-(for-Atari-8bit))
 * [PPUdigitizer (for NES)](PPUdigitizer-(for-NES))
+* [STICdigitizer (for Intellivision)](STICdigitizer-(for-Intellivision))
 * [TIAdigitizer (for Atari 2600)](TIAdigitizer-(for-Atari-2600))
 * [TMSdigitizer (for ColecoVision and MSX)](TMSdigitizer-(for-ColecoVision-and-MSX))
 * [ULAdigitizer (for ZX Spectrum)](ULAdigitizer-(for-ZX-Spectrum))
