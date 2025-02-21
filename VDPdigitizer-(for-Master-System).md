@@ -24,3 +24,21 @@ CLK       | 30 ?                | 35
 The lumacode output can be wired to the analog RF output socket after cutting its traces to the original circuitry. GND goes to the outer shield and LUM to the inner conductor.
 
 ![installation](https://github.com/user-attachments/assets/13b66e01-f2bf-4a17-8d32-73579abb2b64)
+
+## Calibrating the upscaler
+
+The small button on the board is needed for calibrating the threashold voltages for re-quantizing the RGB signals. When pressed, the board enters calibration mode and outputs a black and white image with some extra details on the side. Before you start calibrating the VDPdigitizer board to the output of the VDP, make sure that your upscaler is calibrated to the lumacode signal from the VDPdigitzer. Use the 4-step color gradient on the side for reference and set your upscaler to show this perfectly and with same marging for error es well (do not worry about the image itself during this step).
+It is very important the get this correct first, otherwise the second calibration step is basically impossible to do.
+
+## Calibrating the VDPdigitizer itself
+
+You need to correctly set 3 voltage threashold values for all 3 of the R,G,B channels. Moreover, you need to do this for each of 3 different time phases for each channel to accomodate for variances of the brightnes that occur in a 3-pixel cycle (creating the well-known jailbars). So in total this comes to 27 different values that can be tweaked individually. If you are lucky, the factory settings already work, but I would not count on this.
+The calibration menu consists of 4 lines: On top is the current page number (R1, R2, R3, G1, G2, G3, B1, B2, B3) for which you can change voltages in the other three lines. Navigate the cursor through the lines with short presses of the button and change the value with long presses.
+Each page shows the values of the three threashold voltages for a given color channel (R,G,B) and given time phase (1,2,3). Three values are needed to seperate out the possible 4 luminance values. 
+
+The rest of the screen shows just this single color channel on this time phase. It is shown in grayscales here so you can better distingish what is detected. Use some game where you have many different colors on the screen at the same time and pause the game, so you can do the calibration. By changing the three values you need to make the 4 different levels of gray appear somewhere on the screen at the same time without any flickering. Make sure to leave some safety margin. Repeat this for all 9 color/phase combinations.
+
+After some time of inactivity, the board exits calibration mode and also saves your settings at this point.
+
+![capture2](https://github.com/user-attachments/assets/ab5e50ca-32c0-4deb-baa8-2ebec9e53d6b)
+
