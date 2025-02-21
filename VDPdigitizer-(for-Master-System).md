@@ -5,7 +5,7 @@ This can then be upscaled with a Lumacode-compatible upscaler to pixel perfect H
 
 ## Mod kit
 
-The kit consists of a small board and a short length of2-wire cable. 
+The kit consists of a small board and a length of 2-wire cable. 
 
 ![modkit](https://github.com/user-attachments/assets/ebf73c17-6c53-4b4c-9999-2d42fb78fdb8)
 
