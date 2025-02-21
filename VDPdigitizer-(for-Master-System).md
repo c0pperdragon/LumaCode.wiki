@@ -5,11 +5,20 @@ This can then be upscaled with a Lumacode-compatible upscaler to pixel perfect H
 
 ## Mod kit
 
-The kit consists of a small board and a short length of2-wire cable.
+The kit consists of a small board and a short length of2-wire cable. 
 
 ![modkit](https://github.com/user-attachments/assets/ebf73c17-6c53-4b4c-9999-2d42fb78fdb8)
 
 ## Installation
 
+I show the installation in my Master System II. For the original Master System it will be very similiar, but the signals can be found at slightly different places on the VDP. Connect wires from the holes at the edge of the mod board according to this table. It is not necessary to solder everything directly to the graphics chip, but you can use any place that is connected through a trace to the relevant pin. Use a multimeter to find the most convenient point for soldering. Power (GND and 5V) can be taken directly from the voltage regulator.
+
+Signal    |  VDP pin (original) | VDP pin (SMS II)
+--        | --                  | -- 
+Green     |                     | 
+Blue      |                     |
+Red       |                     |
+CS (sync) |                     |
+CLK       |                     |
 
 ![installation](https://github.com/user-attachments/assets/13b66e01-f2bf-4a17-8d32-73579abb2b64)
