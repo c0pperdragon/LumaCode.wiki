@@ -33,6 +33,7 @@ It is very important the get this correct first, otherwise the second calibratio
 ## Calibrating the VDPdigitizer itself
 
 You need to correctly set 3 voltage threashold values for all 3 of the R,G,B channels. Moreover, you need to do this for each of 3 different time phases for each channel to accomodate for variances of the brightnes that occur in a 3-pixel cycle (creating the well-known jailbars). So in total this comes to 27 different values that can be tweaked individually. If you are lucky, the factory settings already work, but I would not count on this.
+
 The calibration menu consists of 4 lines: On top is the current page number (R1, R2, R3, G1, G2, G3, B1, B2, B3) for which you can change voltages in the other three lines. Navigate the cursor through the lines with short presses of the button and change the value with long presses.
 Each page shows the values of the three threashold voltages for a given color channel (R,G,B) and given time phase (1,2,3). Three values are needed to seperate out the possible 4 luminance values. 
 
