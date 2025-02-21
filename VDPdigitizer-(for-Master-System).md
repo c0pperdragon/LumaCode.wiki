@@ -15,10 +15,10 @@ I show the installation in my Master System II. For the original Master System i
 
 Signal    |  VDP pin (original) | VDP pin (SMS II)
 --        | --                  | -- 
-Green     |                     | 
-Blue      |                     |
-Red       |                     |
-CS (sync) |                     |
-CLK       |                     |
+Green     | 28                  | 29
+Blue      | 27                  | 28
+Red       | 26                  | 27
+CS (sync) |                     | 30
+CLK       |                     | 35
 
 ![installation](https://github.com/user-attachments/assets/13b66e01-f2bf-4a17-8d32-73579abb2b64)
