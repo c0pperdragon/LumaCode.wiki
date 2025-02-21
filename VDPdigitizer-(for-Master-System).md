@@ -25,6 +25,13 @@ The lumacode output can be wired to the analog RF output socket after cutting it
 
 ![installation](https://github.com/user-attachments/assets/13b66e01-f2bf-4a17-8d32-73579abb2b64)
 
+## RGBtoHDMI firmware
+
+Currently, the latest [beta release](https://github.com/IanSB/RGBtoHDMI/releases) supports decoding lumacode from this machine, but does not yet provide 
+a profile and palette file. After installing this release on your SDcard, you need to add the content of this archive to the SDcard as well:
+[master_system_extra_files.zip](https://github.com/user-attachments/files/18909432/master_system_extra_files.zip)
+
+
 ## Calibrating the upscaler
 
 The small button on the board is needed for calibrating the threashold voltages for re-quantizing the RGB signals. When pressed, the board enters calibration mode and outputs a black and white image with some extra details on the side. Before you start calibrating the VDPdigitizer board to the output of the VDP, make sure that your upscaler is calibrated to the lumacode signal from the VDPdigitzer. Use the 4-step color gradient on the side for reference and set your upscaler to show this perfectly and with same margin for error as well (do not worry about the image itself during this step).
