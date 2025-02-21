@@ -15,8 +15,8 @@ I show the installation in my Master System II. For the original Master System i
 
 Signal    |  VDP pin (original) | VDP pin (SMS II)
 --        | --                  | -- 
-Green     | 28                  | 29
-Blue      | 27                  | 28
+Green     | 27                  | 28
+Blue      | 28                  | 29
 Red       | 26                  | 27
 CS (sync) | 29 ?                | 30
 CLK       | 30 ?                | 35
