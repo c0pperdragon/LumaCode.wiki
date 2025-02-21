@@ -43,3 +43,7 @@ After some time of inactivity, the board exits calibration mode and also saves y
 
 ![capture2](https://github.com/user-attachments/assets/ab5e50ca-32c0-4deb-baa8-2ebec9e53d6b)
 
+## Details on color encoding
+
+The specific lumacode signal that comes from the VDPdigitizer follows the overall standard for lumacode and has 3 samples for each pixel. With 2 possible luminance values, each sample encodes exactly one of the 3 original color components, in this order: Red, Green, Blue
+(it can not get more straight-forward than that).
