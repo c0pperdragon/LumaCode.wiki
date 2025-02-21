@@ -18,7 +18,9 @@ Signal    |  VDP pin (original) | VDP pin (SMS II)
 Green     | 28                  | 29
 Blue      | 27                  | 28
 Red       | 26                  | 27
-CS (sync) |                     | 30
-CLK       |                     | 35
+CS (sync) | 29 ?                | 30
+CLK       | 30 ?                | 35
+
+The lumacode output can be wired to the analog RF output socket after cutting its traces to the original circuitry. GND goes to the outer shield and LUM to the inner conductor.
 
 ![installation](https://github.com/user-attachments/assets/13b66e01-f2bf-4a17-8d32-73579abb2b64)
