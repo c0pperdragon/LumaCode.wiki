@@ -56,6 +56,6 @@ sample   | most significant bit | least significant bit
 5        | Y3                   | Y2
 6        | Y1                   | Y0
 
-In addition to compacting the bits in this way, the time duration in each scan line to transfer this data is also stretched by a factor of 7:6. This is possible by using the time span normally allocated to the color burst to transfer useful screen data. Using this method, the data transfer rate is reduced to 3 samples for every tick of the TED pixel clock. This incidentially is exactly the sample rate used for lumacode on the Atari 8-bit machines (both PAL and NTSC respectively) which does work but seems to be right at the edge of what can reliably done with this solution.
+In addition to compacting the bits in this way, the time duration in each scan line to transfer this data is also stretched by a factor of 7:6. This is possible by using the time span normally allocated to the color burst to transfer useful screen data. Using this method, the data transfer rate is reduced to 3 samples for every tick of the TED pixel clock. This incidentially is exactly the sample rate used for lumacode on the Atari 8-bit machines (both PAL and NTSC respectively) which does work but seems to be right at the edge of what can reliably be done with this solution.
  
 
