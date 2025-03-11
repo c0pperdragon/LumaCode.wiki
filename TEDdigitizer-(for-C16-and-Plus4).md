@@ -47,7 +47,7 @@ The color for each pixel can be defined as a 7-bit vector B0-B6 with B0-B3 conta
 The data for each pixel pair X,Y is transfered in the following order.
 
 sample   | most significant bit | least significant bit
----------+----------------------+----------------------
+--       | --                   | --
 0        | X6                   | Y6
 1        | X5                   | X4
 2        | X3                   | X2
