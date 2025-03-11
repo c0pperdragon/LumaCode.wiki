@@ -29,7 +29,7 @@ For this computer an installation is possible without soldering.
 This machine is much more crampted and installation is more complicated and requires soldering and desoldering equipment.
 * Take the mainboard out of the machine.
 * Take the lid off the can where the TED is located.
-* Remove the TED chip and desolder its socket.
+* Remove the TED chip and desolder its socket. Be careful to remember the correct orientation of the chip.
 * Check if the TEDdigitizer can fit in its place. There may be a component (an inductor?) that also needs to be relocated. The LUM/GND output pins of the TEDdigitizer also need to be removed as they will not fit inside the metal shielding.
 * Use some tape to prevent shorting from the TEDdigitizer to various traces and vias on the main board.
 * Solder the TEDdigitzer in place. 
