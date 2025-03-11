@@ -39,9 +39,9 @@ This machine is much more crampted and installation is more complicated and requ
 
 ## Details on color encoding
 
-The TED has a color palette of 16 different hues, each with 8 possible luminance levels. The total number of colors is not 128 but 121 as all colors with the hue "black" are just black regardless of what luminance is selected. To encode this colors, 7 bits are needed per pixel (4 for hue, 3 for luminance).
+The TED has a color palette of 16 different hues, each with 8 possible luminance levels. The total number of colors is not 128 as you would expect, but 121 as all colors with the hue "black" are just black regardless of what luminance is selected. To encode this colors, 7 bits are needed per pixel (4 for hue, 3 for luminance).
 
-The way lumacode works, it always transfers 2 bits per sample. So in order to transfer 7 bits, 4 samples would be needed, wasting one bit. Because the necessary transfer rate is already too high to work reliably, I designed an encoding that combines two pixels into 7 samples without waste.
+The way lumacode works, 2 bits are transfered with each sample. So in order to transfer 7 bits, 4 samples would be needed, wasting one bit. Because the necessary transfer rate is already too high to work reliably, I designed an encoding that combines two pixels into 7 samples without waste.
 
 The color for each pixel can be defined as a 7-bit vector B0-B6 with B0-B3 containing the hue and B4-B6 containing the luminance.
 The data for each pixel pair X,Y is transfered in the following order.
