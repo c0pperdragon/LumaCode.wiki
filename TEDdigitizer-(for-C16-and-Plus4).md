@@ -39,3 +39,23 @@ This machine is much more crampted and installation is more complicated and requ
 
 ## Details on color encoding
 
+The TED has a color palette of 16 different hues, each with 8 possible luminance levels. The total number of colors is not 128 but 121 as all colors with the hue "black" are just black regardless of what luminance is selected. To encode this colors, 7 bits are needed per pixel (4 for hue, 3 for luminance).
+
+The way lumacode works, it always transfers 2 bits per sample. So in order to transfer 7 bits, 4 samples would be needed, wasting one bit. Because the necessary transfer rate is already too high to work reliably, I designed an encoding that combines two pixels into 7 samples without waste.
+
+The color for each pixel can be defined as a 7-bit vector B0-B6 with B0-B3 containing the hue and B4-B6 containing the luminance.
+The data for each pixel pair X,Y is transfered in the following order.
+
+sample   | most significant bit | least significant bit
+---------+----------------------+----------------------
+0        | X6                   | Y6
+1        | X5                   | X4
+2        | X3                   | X2
+3        | X1                   | X0
+4        | Y5                   | Y4
+5        | Y3                   | Y2
+6        | Y1                   | Y0
+
+In addition to compacting the bits in this way, the time duration in each scan line to transfer this data is also stretched by a factor of 7:6. This is possible by using the time span normally allocated to the color burst to transfer useful screen data. Using this method, the data transfer rate is reduced to 3 samples for every tick of the TED pixel clock. This incidentially is exactly the sample rate used for lumacode on the Atari 8-bit machines (both PAL and NTSC respectively) which does work but seems to be right at the edge of what can reliably done with this solution.
+ 
+
