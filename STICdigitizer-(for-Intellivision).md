@@ -19,5 +19,6 @@ TODO: Pictures
 ## RGBtoHDMI software
 
 The [RGBtoHDMI software](https://github.com/hoglet67/RGBtoHDMI/releases) does not yet provide a profile and palette data for this machine. After installing the normal release, you can add the files from this ZIP to the SDcard to have a working profile:
-[intellivision_extra_files.zip](https://github.com/user-attachments/files/18912721/intellivision_extra_files.zip)
+[intellivision_extra_files.zip](https://github.com/user-attachments/files/19270694/intellivision_extra_files.zip)
+
 
