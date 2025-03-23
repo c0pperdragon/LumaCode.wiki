@@ -16,7 +16,7 @@ Bring out the lumacode signal with some wire and maybe install a permanent RCA s
 
 To avoid using  the RF signal altogether, consider installing an A/V mod. Please refer to other sources on how to do this, as this goes beyond the scope of this documentation.
 
-There is a [great jooquuppp video](https://www.youtube.com/watch?v=12d2WdSuGCs) from Mark showing how to do this installation.
+There is a [great video](https://www.youtube.com/watch?v=12d2WdSuGCs) from Mark showing how to do this installation.
 
 ## RGBtoHDMI software
 
