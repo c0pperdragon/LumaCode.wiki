@@ -38,5 +38,5 @@ The installation is very similar to the PAL version. The main difference is how 
 ## RGBtoHDMI software
 
 The [RGBtoHDMI software](https://github.com/hoglet67/RGBtoHDMI/releases) does not yet provide a profile and palette data for this machine. After installing the normal release, you can add the files from this ZIP to the SDcard to have a working profile:
-[g7000_extra_files.zip](https://github.com/user-attachments/files/19270764/g7000_extra_files.zip)
+[G7000_extrafiles.zip](https://github.com/user-attachments/files/19736329/G7000_extrafiles.zip)
 
