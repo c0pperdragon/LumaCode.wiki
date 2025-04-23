@@ -34,7 +34,7 @@ a profile and palette file. After installing this release on your SDcard, you ne
 
 ## Calibrating the upscaler
 
-The small button on the board is needed for calibrating the threashold voltages for re-quantizing the RGB signals. When pressed, the board enters calibration mode and outputs a black and white image with some extra details on the side. Before you start calibrating the VDPdigitizer board to the output of the VDP, make sure that your upscaler is calibrated to the lumacode signal from the VDPdigitzer. Use the 4-step color gradient on the side for reference and set your upscaler to show this perfectly and with same margin for error as well (do not worry about the image itself during this step).
+The small button on the board is needed for calibrating the threashold voltages for re-quantizing the RGB signals. When pressed, the board enters calibration mode and outputs a black and white image with some extra details on the side. Before you start calibrating the VDPdigitizer board to the output of the VDP, make sure that your upscaler is calibrated to the lumacode signal from the VDPdigitzer. Use the 4-step color gradient on the side for reference and set your upscaler to show this perfectly and with some margin for error as well (do not worry about the image itself during this step).
 It is very important the get this correct first, otherwise the second calibration step is basically impossible to do.
 
 ## Calibrating the VDPdigitizer itself
