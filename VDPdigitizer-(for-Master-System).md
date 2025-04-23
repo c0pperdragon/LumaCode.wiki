@@ -44,7 +44,7 @@ You need to correctly set 3 voltage threashold values for all 3 of the R,G,B cha
 The calibration menu consists of 4 lines: On top is the current page number (R1, R2, R3, G1, G2, G3, B1, B2, B3) for which you can change voltages in the other three lines. Navigate the cursor through the lines with short presses of the button and change the value with long presses.
 Each page shows the values of the three threashold voltages for a given color channel (R,G,B) and given time phase (1,2,3). Three values are needed to seperate out the possible 4 luminance values. 
 
-The rest of the screen shows just this single color channel on this time phase. It is shown in grayscales here so you can better distingish what is detected. Use some game where you have many different colors on the screen at the same time and pause the game, so you can do the calibration. By changing the three values you need to make the 4 different levels of gray appear somewhere on the screen at the same time without any flickering. Make sure to leave some safety margin. Repeat this for all 9 color/phase combinations.
+The rest of the screen shows just this single color channel on this time phase. It is shown in grayscales here so you can better distinguish what is detected. Use some game where you have many different colors on the screen at the same time and pause the game, so you can do the calibration. By changing the three values you need to make the 4 different levels of gray appear somewhere on the screen at the same time without any flickering. Make sure to leave some safety margin. Repeat this for all 9 color/phase combinations.
 
 After some time of inactivity, the board exits calibration mode and also saves your settings at this point.
 
