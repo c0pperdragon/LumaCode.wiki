@@ -11,15 +11,16 @@ The kit consists of a small board and a length of 2-wire cable.
 
 ## Installation
 
-I show the installation in my Master System II. For the original Master System it will be very similiar, but the signals can be found at slightly different places on the VDP. Connect wires from the holes at the edge of the mod board according to this table. It is not necessary to solder everything directly to the graphics chip, but you can use any place that is connected through a trace to the relevant pin. Use a multimeter to find the most convenient point for soldering. Power (GND and 5V) can be taken directly from the voltage regulator.
+I show the installation in my Master System II that has a 315-5246 VDP chip. For the original Master System it will be very similiar, but the signals can be found at slightly different places on the older 315-5124 VDP (which is the one that has the pins in the usual arrangement but with narrower pitch). 
+Connect wires from the holes at the edge of the mod board according to this table. It is not necessary to solder everything directly to the graphics chip, but you can use any place that is connected through a trace to the relevant pin. Use a multimeter to find the most convenient point for soldering. Power (GND and 5V) can be taken directly from the voltage regulator.
 
-Signal    |  VDP pin (original) | VDP pin (SMS II)
+Signal    | VDP pin (315-5124)  | VDP pin (315-5246)
 --        | --                  | -- 
 Green     | 27                  | 28
 Blue      | 28                  | 29
 Red       | 26                  | 27
-CS (sync) | 29 ?                | 30
-CLK       | 30 ?                | 35
+CS (sync) | 29                  | 30
+CLK       | 30                  | 35
 
 The lumacode output can be wired to the analog RF output socket after cutting its traces to the original circuitry. GND goes to the outer shield and LUM to the inner conductor.
 
