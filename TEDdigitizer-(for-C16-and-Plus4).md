@@ -29,13 +29,14 @@ For this computer an installation is possible without soldering.
 This machine is much more crampted and installation is more complicated and requires soldering and desoldering equipment.
 * Take the mainboard out of the machine.
 * Take the lid off the can where the TED is located.
-* Remove the TED chip and desolder its socket. Be careful to remember the correct orientation of the chip.
-* Check if the TEDdigitizer can fit in its place. There may be a component (an inductor?) that also needs to be relocated. The LUM/GND output pins of the TEDdigitizer also need to be removed as they will not fit inside the metal shielding.
-* Use some tape to prevent shorting from the TEDdigitizer to various traces and vias on the main board.
-* Solder the TEDdigitzer in place. 
+* Remove the TED chip. Be careful to remember the correct orientation of the chip.
+* Check if the TEDdigitizer can fit in its place. There may be a component (an inductor?) that also needs to be relocated. The LUM/GND output pins of the TEDdigitizer also need to be removed or bent upwards as they will not fit inside the metal shielding.
+* Put the TEDdigitzer into the socket. 
 * Prepare the RF output jack like for the installation in the C16.
 * Solder wires from the GND/LUM holes to the RF output jack. If you want to close the lid of the RF can later, bring the wires through one of the holes. 
-* Put the TED into the TEDdigitizer and tidy up the installation.
+* Put the TED into the TEDdigitizer.
+* In order to be able to put back the lid of the metal can (also for purposes of heat dissipation) you will need to bend the 
+metal strip that is in contact with the TED.
 
 ## Details on color encoding
 
