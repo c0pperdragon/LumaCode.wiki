@@ -28,6 +28,8 @@ The lumacode output can be wired to the analog RF output socket after cutting it
 
 ## Installation variant: SMS 1 with later VDP chip
 
+This picture was sent by a user who removed the RF modulator entirely and used the space to also add an extra audio jack alongside the lumacode output.
+
 ![Chip-mounted](https://github.com/user-attachments/assets/9cfea4d9-9594-4a76-92dd-1f57aa91f744)
 
 
@@ -55,6 +57,10 @@ The rest of the screen shows just this single color channel on this time phase. 
 After some time of inactivity, the board exits calibration mode and also saves your settings at this point.
 
 ![capture2](https://github.com/user-attachments/assets/ab5e50ca-32c0-4deb-baa8-2ebec9e53d6b)
+
+## Taking care of audio
+
+The VDPdigitizer only creates a lumacode signal that encodes the video. If you happen to have a machine that natively only creates an RF signal with video and audio combined, you may want to add some extra modification to get normal analog audio as well. I don't want to go into much details here as there will probably be enough and better resources online on how to do that. My own installation picture may still give you a hint, though. 
 
 ## Details on color encoding
 
