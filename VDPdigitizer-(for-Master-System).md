@@ -26,6 +26,11 @@ The lumacode output can be wired to the analog RF output socket after cutting it
 
 ![installation](https://github.com/user-attachments/assets/13b66e01-f2bf-4a17-8d32-73579abb2b64)
 
+## Installation variant: SMS 1 with later VDP chip
+
+![Chip-mounted](https://github.com/user-attachments/assets/9cfea4d9-9594-4a76-92dd-1f57aa91f744)
+
+
 ## RGBtoHDMI firmware
 
 Currently, the latest [beta release](https://github.com/IanSB/RGBtoHDMI/releases) supports decoding lumacode from this machine, but does not yet provide 
