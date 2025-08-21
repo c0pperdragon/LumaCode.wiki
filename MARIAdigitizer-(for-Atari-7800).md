@@ -36,8 +36,9 @@ Copy the content of the archive directly on top of the files of the usual RGBtoH
 
 ## Details on color encoding
 
-The Atari 7800 console can generate a total of 256 colors with a horizontal resolution of 320. The encoding is relatively straight-forward. Every pixel needs 8 bit that are split up in the usual pairs of pixels that can be transfered by one voltage sample each. See the general description of lumacode on how this works. 
-To handle the unusually high amount of data necessary for each line, the encoder makes use of much more than the usual visible 
-horizontal area of the screen. Horizontal sync pulses are extremely narrowed down, so regular TVs may not be able to 
-properly show the raw lumacode signal as a black & white image. A compatible upscaler must be able to cope with that. 
+The Atari 7800 console can generate a total of 256 colors with a horizontal resolution of 320. The encoding is relatively straight-forward. Every pixel needs 8 bits that are split up in the usual pairs of bits that can be transfered by one voltage sample each. See the general description of lumacode on how this works. 
+To handle the unusually high amount of data necessary for each line while not exceeding the usual sample rate, 
+the encoder makes use of much more than the usually visible horizontal area of the screen. 
+Horizontal sync pulses are extremely narrowed down, so regular TVs may not be able to 
+properly show the raw lumacode signal as a black & white image. A compatible upscaler will be able to cope with that. 
 
