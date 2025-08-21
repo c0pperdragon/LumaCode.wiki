@@ -9,10 +9,13 @@ The kit consists of the board that sits under the MARIA chip, and a cable with a
 ![kit](https://github.com/user-attachments/assets/f05cf3d7-93b7-4fbb-9d47-d352480e259c)
 
 ## Installation
-After removing the MARIA chip, insert the mod board in its socket and put the MARIA on top.
+After removing the MARIA chip, insert the mod board in its socket and put the MARIA on top (look at the notch to get the orientation right).
 
 Use the RCA jack to bring the lumacode signal to a convient location either on the case or maybe in the spot where the
 RF modulator normally sits, reusing the holes in the case.
+
+For a complete solution audio also needs to be taken care of. You will need to use your own judgement on how to do this as this is
+not in the scope of this instructions. There are some YouTube tutorials available as well as commercial products.
 
 ## Compatiblity with 2600 cartridges
 The MARIAdigitizer not only monitors all signals that are sent to the MARIA chip, but also all signals for the TIA.
