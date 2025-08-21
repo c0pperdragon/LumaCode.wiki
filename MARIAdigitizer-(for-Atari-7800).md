@@ -1,8 +1,12 @@
 The MARIAdigitizer is a small board to be used in the Atari 7800 console to create a LumaCode video signal by sniffing
 the relevant signals inside the machine and re-creating the intended video output.
 
+<img width="840" height="524" alt="mario_brothers" src="https://github.com/user-attachments/assets/2b7f5f3c-5739-4727-a728-6babef277a75" />
+
 ## Mod kit
 The kit consists of the board that sits under the MARIA chip, and a cable with a detachable RCA jack.
+
+![kit](https://github.com/user-attachments/assets/f05cf3d7-93b7-4fbb-9d47-d352480e259c)
 
 ## Installation
 After removing the MARIA chip, insert the mod board in its socket and put the MARIA on top.
