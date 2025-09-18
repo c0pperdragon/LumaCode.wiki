@@ -37,7 +37,7 @@ The resulting lumacode signal and its accompanying ground return can be taken fr
 
 There are various board layouts for this console. In my machine, the installation to the underside of the main board looks like the picture provided.
 
-I used some double-sided tape to stick the mod board to a convenient location and wired up GND and 5V to some nearby solder points with silver wire. All the input signals are connected to the corresponding points on the underside of the PCB. Refer to the picture for where to take what.
+I used some double-sided tape to stick the mod board to a convenient location and wired up GND and 5V to some nearby solder points with silver wire. All the input signals are connected to the corresponding points on the underside of the PCB. Refer to the picture for where to take what. Also close the solder jumper labeled "INV SYN".
 
 If you have a different board layout you may have to do some research on what is what. In any case, the main graphics chip is the only one with 28 pins, so should be easy to find. The second relevant IC has always 16 pins, as far as I know, so this should narrow down the possibilities. 
 
