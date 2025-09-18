@@ -24,8 +24,8 @@ from the host machine and also mixed into the output.
 
 ![underside](https://github.com/user-attachments/assets/66f45bbc-9822-440a-89b4-3acee49e8d2a)
 
-The row of holes on the one side need to be connected to power (GND, 5V) and all necessary input signals. SYN is the composite signal. If the machine only provides seperate HSYNC and VSYNC, connect HSYNC here and VSYNC to VSY (which should be left unconnected otherwise). Color data goes to D0 - D3. 
-The pixel clock needs to be provided as well at CLK. 
+The row of holes on the one side need to be connected to power (GND, 5V) and all necessary input signals. SYN is the composite synch signal. If the machine only provides seperate HSYNC and VSYNC, connect HSYNC here and VSYNC to VSY (which should be left unconnected otherwise). Color data goes to D0 - D3. 
+The pixel clock needs to be provided at CLK. 
 
 All inputs can also be inverted by closing the corresponding solder jumper. For the G7000, for example, this needs to be done for the sync signal.
 
