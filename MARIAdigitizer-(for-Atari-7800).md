@@ -31,7 +31,7 @@ lumacode to create HDMI. One possibility is the RGBtoHDMI Mono & Lumacode.
 
 Currently the RGBtoHDMI software does not support the 7800 mode out of the box. You need to add a few extra files 
 to the SDcard in the RGBtoHDMI: 
-[atari7800_extra_files.zip](https://github.com/user-attachments/files/21925339/atari7800_extra_files.zip)
+[atari7800_extra_files.zip](https://github.com/user-attachments/files/23003098/atari7800_extra_files.zip)
 Copy the content of the archive directly on top of the files of the usual RGBtoHDMI software.
 
 ## Details on color encoding
