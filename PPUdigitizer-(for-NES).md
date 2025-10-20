@@ -117,7 +117,3 @@ sample 1 | sample 2 | sample 3 | raw index | NES color | emphasis
 3         | 3         | 1         | 61        | $3B       | unchanged
 3         | 3         | 2         | 62        | $3C       | unchanged
 3         | 3         | 3         | 63        | $3D       | unchanged
-
-## RGBtoHDMI firmware
-
-For the moment, the support of the RGBtoHDMI for decoding this signal is in a beta stage. The firmware can be found at https://github.com/IanSB/RGBtoHDMI/releases .
