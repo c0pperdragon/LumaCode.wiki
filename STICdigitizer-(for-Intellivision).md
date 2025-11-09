@@ -18,3 +18,8 @@ To avoid using  the RF signal altogether, consider installing an A/V mod. Please
 
 There is a [great video](https://www.youtube.com/watch?v=12d2WdSuGCs) from Mark showing how to do this installation.
 
+## Details on color encoding
+
+The Intellivision uses a 16-color palette so every pixel needs 4 bits to encode its color. This is done by two lumacode samples, the first encodes the two most significant bits, the second sample the two least significant bits. Assignment of colors to these indizes can be found in
+[this wikipedia arcticle](https://en.wikipedia.org/wiki/List_of_video_game_console_palettes#Intellivision)
+
