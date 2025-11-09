@@ -18,7 +18,3 @@ To avoid using  the RF signal altogether, consider installing an A/V mod. Please
 
 There is a [great video](https://www.youtube.com/watch?v=12d2WdSuGCs) from Mark showing how to do this installation.
 
-## RGBtoHDMI software
-
-The [RGBtoHDMI software](https://github.com/hoglet67/RGBtoHDMI/releases) does not yet provide a profile and palette data for this machine. After installing the normal release, you can add the files from this ZIP to the SDcard to have a working profile:
-[intellivision_extra_files.zip](https://github.com/user-attachments/files/20639879/intellivision_extra_files.zip)
