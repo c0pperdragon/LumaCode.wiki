@@ -21,7 +21,7 @@ Full documentation and instructions are found on the [RGBtoHDMI wiki](https://gi
 Note: For wiring up the variant of the RGBtoHDMI with the 6-pin analog input connector, please check these 
 [specific instructions](https://github.com/c0pperdragon/LumaCode/wiki/Overview#wiring-up-the-rgbtohdmi).
 
-### Basic on audio support
+### Basic audio support
 
 This board can be retro-fitted with an audio encoder. This will take a mono audio signal from the first ring of the TRRS input jack (the lumacode is taken from the tip of the connector) and allows the Raspberry Pi software to inject the audio signal into the HDMI data stream.
 Variants of this board with pre-installed audio encoder are also available on my store.
