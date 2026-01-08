@@ -29,5 +29,6 @@ Variants of this board with pre-installed audio encoder are also available on my
 ### Stereo audio modification
 
 If you already have the RGBtoHDMI Mono & Lumacode with Audio, you can modify it to support stero audio input as well. For this you need a cable with a TRRS (tip,ring,ring,sleeve) connector. These contacts need to deliver lumacode, left audio, right audio, ground. Take care to get a cable where the common ground is at the sleeve. There are other cables available where ground is on the second ring instead. These will not work.
+
 Add a wire from the still unconnected pin of the TRRS socket to the solder pad labeled "Right". On the underside of the board is the solder jumper JP8. This is normally closed with a solder blob to allow additional grounding of the sleve when using the normal TRS connector. For use with your new cable, you need to open this jumper by removing the solder.
  
