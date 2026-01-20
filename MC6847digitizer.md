@@ -9,7 +9,7 @@ Machines already reported working:
 * Laser 310
 
 ## Mod kit contents
-The mod kit contains the FPGA board, a length of two-write cable and a black RCA jack. For machines that have an existing RF modulator, I recommend to re-purpose its output jack for lumacode. Otherwise the black RCA jack can be installed somewhere in the case.
+The mod kit contains the FPGA board, a length of two-wire cable and a black RCA jack. For machines that have an existing RF modulator, I recommend to re-purpose its output jack for lumacode. Otherwise the black RCA jack can be installed somewhere in the case.
 
 ![kit](https://github.com/user-attachments/assets/cbf17aba-2a90-4ff8-9451-3ad475d82a57)
 
