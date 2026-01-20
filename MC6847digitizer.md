@@ -18,9 +18,14 @@ The mod kit contains the FPGA board, a length of two-write cable and a black RCA
 It is impossible to give instructions for all possible machines, so you need to use your own judgement on how to do it. Nevertheless, I can provide some pictures on how the installation looks in my Laser 310:
 
 ### Solder to underside of the video chip
+When placing the board make sure to properly align the notch mark with the notch on the video chip. If your main board has exposed contacts in this place, use some isolation tape to prevent short circuits. You only need to add spöder to the pin holes that are inside the box markings.
+ 
 ![install1](https://github.com/user-attachments/assets/a9c9dfb9-faee-48ef-afd4-ef1212029476)
 
 ### Repurpose the RF output jack
+
+Before reusing the jack, make sure that all contact of the inner conductor to the original circuitry are propery disconnected. Sometimes this can be easily done by just cutting a wire. Connect the LUM pad of the MC6847 digitizer to the inner conductor and the GND pad to some convenient GND point nearby. 
+
 ![install2](https://github.com/user-attachments/assets/5e0c6e0a-2e95-4f6d-882b-27e5f50eeb82)
 
 ## Details on color encoding
