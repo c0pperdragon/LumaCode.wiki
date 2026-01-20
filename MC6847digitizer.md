@@ -3,7 +3,7 @@ The MC6847digitizer can be used to modify computers with a MC6847 video chip. Th
 ![screenshot](https://github.com/user-attachments/assets/8514abcb-ca5f-4544-aca5-11e37df760f4)
 
 ## Compatibility
-There is a wide range of computers that use the MC6847 in very different ways. This board is designed to work with all of them, but some initial incompatibilities can not be ruled out for any given machines. Specifically the way in which PAL systems make the chip generate a 50 Hz signal could be problematic.
+There is a wide range of computers that use the MC6847 in very different ways. This board is designed to work with all of them, but some initial incompatibilities can not be ruled out for any given machine. Specifically the way in which PAL systems make the chip generate a 50 Hz signal could be problematic.
 
 Machines already reported working:
 * Laser 310
