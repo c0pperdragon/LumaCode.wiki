@@ -28,6 +28,10 @@ Before reusing the jack, make sure that all contacts of the inner conductor to t
 
 ![install2](https://github.com/user-attachments/assets/5e0c6e0a-2e95-4f6d-882b-27e5f50eeb82)
 
+### Alternative character set
+
+If you want you can switch the board to use the character set that was orignally used in the Dragon 200E. This contains lower case characters and some spanish special characters in place of the inverted characters. To use to this set, close the solder jumper JP1.
+
 ## Details on color encoding
 
 For every pixel of the MC6847, the Lumacode signal contains 2 samples. With 4 luma levels per sample this gives 16 possible combinations of which 12 are used for colors of the MC6847, and one combination is used during the horizontal and vertical blanking. 
