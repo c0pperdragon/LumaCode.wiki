@@ -15,7 +15,7 @@ The mod kit contains the FPGA board, a length of two-write cable and a black RCA
 
 ## Installation
 
-It is impossible to give instructions for all possible machines, so you need to use your own judgement on how to do it. Nevertheless, I here provide some pictures on how it the installation looks in my Laser 310:
+It is impossible to give instructions for all possible machines, so you need to use your own judgement on how to do it. Nevertheless, I can provide some pictures on how the installation looks in my Laser 310:
 
 ### Solder to underside of the video chip
 ![install1](https://github.com/user-attachments/assets/a9c9dfb9-faee-48ef-afd4-ef1212029476)
