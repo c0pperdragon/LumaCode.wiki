@@ -1,4 +1,4 @@
-The MC6847digitizer can be used to modify computeres with a MC6847 video chip. This board passively listens to the input signals going into the chip and creates a lumacode signal suitable for pixel-perfect upscaling to HDMI. Upscaling can be done with either an RGBtoHDMI device or maybe other upscalers compatible with this specific signal.
+The MC6847digitizer can be used to modify computers with a MC6847 video chip. This board passively listens to the input signals going into the chip and creates a lumacode signal suitable for pixel-perfect upscaling to HDMI. Upscaling can be done with either an RGBtoHDMI device or maybe other upscalers compatible with this specific signal.
 
 ![screenshot](https://github.com/user-attachments/assets/8514abcb-ca5f-4544-aca5-11e37df760f4)
 
