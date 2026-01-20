@@ -1,0 +1,47 @@
+The MC6847digitizer can be used to modify computeres with a MC6847 video chip. This board passively listens to the input signals going into the chip and creates a lumacode signal suitable for pixel-perfect upscaling to HDMI. Upscaling can be done with either an RGBtoHDMI device or maybe other upscalers compatible with this specifc signal.
+
+![screenshot](https://github.com/user-attachments/assets/8514abcb-ca5f-4544-aca5-11e37df760f4)
+
+## Compatibility
+There is a wide range of computers that use the MC6847 in very different ways. This board is designed to work with all of them, but some initial incompatibilities can not be ruled out for any given machines. Specifically the way in which PAL systems make the chip generate a 50 Hz signal could be problematic.
+
+Machines already reported working:
+* Laser 310
+
+## Mod kit contents
+The mod kit contains the FPGA board and a length of two-write cable and a black RCA jack. For machines that have an existing RF modulator, I recommend to re-purpose its output jack for lumacode. Otherwise the black RCA jack can be installed somewhere in the case.
+
+![kit](https://github.com/user-attachments/assets/cbf17aba-2a90-4ff8-9451-3ad475d82a57)
+
+## Installation
+
+It is impossible to give instructions for all possible machines, so you need to use your own judgement on how to do it. Nevertheless, I here provide some pictures on how it the installation looks in my Laser 310:
+
+### Solder to underside of the video chip
+![install1](https://github.com/user-attachments/assets/a9c9dfb9-faee-48ef-afd4-ef1212029476)
+
+### Repurpose the RF output jack
+![install2](https://github.com/user-attachments/assets/5e0c6e0a-2e95-4f6d-882b-27e5f50eeb82)
+
+## Details on color encoding
+
+For every pixel of the MC6847, the Lumacode signal contains 2 samples. With 4 luma levels per sample this gives 16 possible combinations of which 12 are used for colors of the MC6847, and one combination is used during the horizontal and vertical blanking. 
+
+sample 1 | sample 2 | color 
+-------- | -------- | ---------- 
+0        | 0        | blanking
+0        | 1        | black
+0        | 2        | red
+0        | 3        | light orange
+1        | 0        | dark orange
+1        | 1        | dark green
+1        | 2        | blue
+1        | 3        | buff
+2        | 0        | orange
+2        | 1        | magenta
+2        | 2        | cyan
+2        | 3        | 
+3        | 0        | green
+3        | 1        | yellow
+3        | 2        | 
+3        | 3        | 
