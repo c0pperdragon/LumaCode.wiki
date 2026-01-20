@@ -24,7 +24,7 @@ When placing the board make sure to properly align the notch mark with the notch
 
 ### Repurpose the RF output jack
 
-Before reusing the jack, make sure that all contact of the inner conductor to the original circuitry are propery disconnected. Sometimes this can be easily done by just cutting a wire. Connect the LUM pad of the MC6847 digitizer to the inner conductor and the GND pad to some convenient GND point nearby. 
+Before reusing the jack, make sure that all contacts of the inner conductor to the original circuitry are propery disconnected. Sometimes this can be easily done by just cutting a wire. Connect the LUM pad of the MC6847 digitizer to the inner conductor and the GND pad to some convenient GND point nearby. 
 
 ![install2](https://github.com/user-attachments/assets/5e0c6e0a-2e95-4f6d-882b-27e5f50eeb82)
 
