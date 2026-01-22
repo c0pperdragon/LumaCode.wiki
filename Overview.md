@@ -10,7 +10,7 @@ Machines supporting LumaCode output provide a standard RCA (a.k.a. Cinch) jack s
 The signal closely resembles a standard composite video signal with the same 75ohm termination required at the receiver. For this reason it is possible to just plug it into any TV that has a composite video or mono input jack. The image will then show some grayscale pattern roughly resembling the original picture. This is usefull to get a quick check if the device is working.
 Output impedance is specified as 75 ohm and with a matching 75 ohm termination at the receiver, it will directly see the specified voltages (everything is DC coupled).
 
-All information is transfered in a semi-digital form, which means all visible data is encoded using 4 different voltage levels. A 5th level is used for the sync signal. With 4 different levels, 2 bits of information can be transfered at each sample point.
+All information is transfered in a quaternary digital form, which means all visible data is encoded using 4 different voltage levels. A 5th level is used for the sync signal. With 4 different levels, 2 bits of information can be transfered at each sample point.
 
 | bit pattern | voltage  |
 | ----------- | -------- |
