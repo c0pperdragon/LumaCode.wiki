@@ -32,6 +32,16 @@ Before reusing the jack, make sure that all contacts of the inner conductor to t
 
 If you want you can switch the board to use the character set that was orignally used in the Dragon 200E. This contains lower case characters and some spanish special characters in place of the inverted characters. To use to this set, close the solder jumper JP1.
 
+## RGBtoHDMI profile 
+
+As long as the official (or beta) firmware of the RGBtoHDMI does come with a profile for this machine, you can add these files to your installation on the microSD card:
+
+[rgbtohdmi_extrafiles_mc6847.zip](https://github.com/user-attachments/files/24825401/rgbtohdmi_extrafiles_mc6847.zip)
+
+Just copy these files on top of a regular install. 
+
+It is probably impossible to chose a color palette that suits every taste. I just used the colors from this wikipedia article (https://en.wikipedia.org/wiki/List_of_8-bit_computer_hardware_graphics) as a base and slighty changed the brightness until it looked fine to me. 
+
 ## Details on color encoding
 
 For every pixel of the MC6847, the Lumacode signal contains 2 samples. With 4 luma levels per sample this gives 16 possible combinations of which 12 are used for colors of the MC6847, and one combination is used during the horizontal and vertical blanking. 
