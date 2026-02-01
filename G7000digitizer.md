@@ -45,21 +45,21 @@ The installation is very similar to the PAL version. The main difference is how 
 
 The 16 possible colors of this machine are encode with 2 lumacode samples each. The first sample encodes the higher 2 bits of the color index, the second sample encodes the lower two bits. 
 
-First sample | Second sample | default RGB
------------- | ------------- | ----------------------------
-0            |             0 | 000000
-0            |             1 | 0000b6
-0            |             2 | 00b600
-0            |             3 | 00b6b6
-1            |             0 | b60000
-1            |             1 | b600b6
-1            |             2 | b6b600
-1            |             3 | b6b6b6
-2            |             0 | 494949
-2            |             1 | 4949ff
-2            |             2 | 49ff49
-2            |             3 | 49ffff
-3            |             0 | ff4949
-3            |             1 | ff49ff
-3            |             2 | ffff49
-3            |             3 | ffffff
+First sample | Second sample | Color       | default RGB
+------------ | ------------- | -------------------------
+0            |             0 | Black       | 000000
+0            |             1 | dark blue   | 0000b6
+0            |             2 | dark green  | 00b600
+0            |             3 | dark cyan   | 00b6b6
+1            |             0 | dark red    | b60000
+1            |             1 | dark purple | b600b6
+1            |             2 | dark yellow | b6b600
+1            |             3 | grey        | b6b6b6
+2            |             0 | dark grey   | 494949
+2            |             1 | blue        | 4949ff
+2            |             2 | green       | 49ff49
+2            |             3 | cyan        | 49ffff
+3            |             0 | red         | ff4949
+3            |             1 | purple      | ff49ff
+3            |             2 | yellow      | ffff49
+3            |             3 | white       | ffffff
