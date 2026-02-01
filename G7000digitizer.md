@@ -47,4 +47,4 @@ The 16 possible colors of this machine are encode with 2 lumacode samples each. 
 
 Index | default RGB
 ----- | ------ 
-0     | <p style="color=red">red</p> 
+0     | $${\bgcolor{red}this is red}$$
