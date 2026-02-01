@@ -47,7 +47,7 @@ The 16 possible colors of this machine are encode with 2 lumacode samples each. 
 
 First sample | Second sample | Color       | default RGB
 ------------ | ------------- | ------------|------------
-0            |             0 | Black       | 000000
+0            |             0 | black       | 000000
 0            |             1 | dark blue   | 0000b6
 0            |             2 | dark green  | 00b600
 0            |             3 | dark cyan   | 00b6b6
