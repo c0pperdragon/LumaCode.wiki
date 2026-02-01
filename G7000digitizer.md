@@ -45,7 +45,6 @@ The installation is very similar to the PAL version. The main difference is how 
 
 The 16 possible colors of this machine are encode with 2 lumacode samples each. The first sample encodes the higher 2 bits of the color index, the second sample encodes the lower two bits. 
 
-Color  |  RGBtoHDMI default RGB
-------------------------
-0      | style="background:#00ff00;" black 
-
+Index | default RGB
+----- | ------ 
+0     | style="background:#00ff00;" black 
