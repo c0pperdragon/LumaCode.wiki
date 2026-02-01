@@ -47,4 +47,4 @@ The 16 possible colors of this machine are encode with 2 lumacode samples each. 
 
 Index | default RGB
 ----- | ------ 
-0     | style="background:#00ff00;" black 
+0     | style="colro=blue, background:#00ff00;" black 
