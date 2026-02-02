@@ -40,7 +40,7 @@ The Atari 7800 console can generate a total of 256 colors with a horizontal reso
 To handle the unusually high amount of data necessary for each line while not exceeding the usual sample rate, 
 the encoder makes use of much more than the usually visible horizontal area of the screen. 
 Horizontal sync pulses are extremely narrowed down, so regular TVs may not be able to 
-properly show the raw lumacode signal as a black & white image. A compatible upscaler will be able to cope with that. 
+properly show the raw lumacode signal as a black & white image. A compatible upscaler needs to be able to cope with that. 
 
 Default RGB values used by RGBtoHDMI for PAL
 hue|lum: 0|1     |2     |3     |4     |5     |6     |7     |8     |9     |10    |11    |12    |13    |14    |    15
