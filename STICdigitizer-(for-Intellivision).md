@@ -20,6 +20,23 @@ There is a [great video](https://www.youtube.com/watch?v=12d2WdSuGCs) from Mark 
 
 ## Details on color encoding
 
-The Intellivision uses a 16-color palette so every pixel needs 4 bits to encode its color. This is done by two lumacode samples, the first encodes the two most significant bits, the second sample the two least significant bits. Assignment of colors to these indizes can be found in
-[this wikipedia arcticle](https://en.wikipedia.org/wiki/List_of_video_game_console_palettes#Intellivision)
+The Intellivision uses a 16-color palette so every pixel needs 4 bits to encode its color. This is done by two lumacode samples, the first encodes the two most significant bits, the second sample the two least significant bits. Assignment of colors to these indizes are given by this table:
 
+Index   Color        | RGB value used RGBtoHDMI
+----- | ------------ | -------------------------------
+0     | Black        | 000000
+1     | Blue         | 002dff
+2     | Red          | ff3e00
+3     | Tan          | c9d464
+4     | Dark Green   | 00780f
+5     | Green        | 00a720
+6     | Yellow       | faea27
+7     | White        | fffcff
+8     | Gray         | a7a8a8
+9     | Cyan         | 5acbff
+10    | Orange       | ffa600
+11    | Brown        | 3c5800
+12    | Magenta      | ff3276
+13    | Light Blue   | bd95ff
+14    | Yellow-Green | 6ccd30
+15    | Purple	     | c81a7d
