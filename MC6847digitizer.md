@@ -46,21 +46,21 @@ It is probably impossible to chose a color palette that suits every taste. I jus
 
 For every pixel of the MC6847, the Lumacode signal contains 2 samples. With 4 luma levels per sample this gives 16 possible combinations of which 12 are used for colors of the MC6847, and one combination is used during the horizontal and vertical blanking. 
 
-sample 1 | sample 2 | color 
--------- | -------- | ---------- 
-0        | 0        | blanking
-0        | 1        | black
-0        | 2        | red
-0        | 3        | light orange
-1        | 0        | dark orange
-1        | 1        | dark green
-1        | 2        | blue
-1        | 3        | buff
-2        | 0        | orange
-2        | 1        | magenta
-2        | 2        | cyan
-2        | 3        | 
-3        | 0        | green
-3        | 1        | yellow
-3        | 2        | 
-3        | 3        | 
+sample 1 | sample 2 | color        | RGB values used by RGBtoHDMI
+-------- | -------- | ------------ | ---------------------------- 
+0        | 0        | blanking     | 000000
+0        | 1        | black        | 000000
+0        | 2        | red          | E2200A
+0        | 3        | light orange | CDBBAA
+1        | 0        | dark orange  | 442000
+1        | 1        | dark green   | 003000
+1        | 2        | blue         | 0320FF
+1        | 3        | buff         | CDDBE0
+2        | 0        | orange       | CD9933
+2        | 1        | magenta      | CB39E2
+2        | 2        | cyan         | 16D0E2
+2        | 3        |              |
+3        | 0        | green        | 1CD510
+3        | 1        | yellow       | E2DB0f
+3        | 2        |              |
+3        | 3        |              |
