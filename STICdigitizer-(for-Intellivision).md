@@ -22,7 +22,7 @@ There is a [great video](https://www.youtube.com/watch?v=12d2WdSuGCs) from Mark 
 
 The Intellivision uses a 16-color palette so every pixel needs 4 bits to encode its color. This is done by two lumacode samples, the first encodes the two most significant bits, the second sample the two least significant bits. Assignment of colors to these indizes are given by this table:
 
-Index   Color        | RGB value used RGBtoHDMI
+Index | Color        | RGB value used RGBtoHDMI
 ----- | ------------ | -------------------------------
 0     | Black        | 000000
 1     | Blue         | 002dff
