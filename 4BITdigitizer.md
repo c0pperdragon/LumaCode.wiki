@@ -10,7 +10,7 @@ clock as well as the sync signal must also be available.
 
 Some computers that meet these criteria are: 
 * Philips gamepack G7000
-* Magnavox Odssey II
+* Magnavox Odyssey II
 * Fairchild Channel F
 
 ## The mod board
