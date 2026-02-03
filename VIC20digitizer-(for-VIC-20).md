@@ -17,4 +17,23 @@ Drill a hole in the case in some convenient spot for the RCA jack and install th
 
 The VIC20digitizer uses the exact same system for encoding its 16 colors as does the 
 [VICIIdizer](https://github.com/c0pperdragon/LumaCode/wiki/VIC-II-dizer-(for-the-C64-computer)#details-on-color-encoding).
-The same lumacode sample values map to the same color indizes as on the C64. The lower 8 colors also already look identical.
+The same lumacode sample values map to the same color indizes as on the C64. 
+
+first half-pixel | second half-pixel | VIC 20 color | color name | Colors used by RGBtoDHMI
+-- | -- | -- | ----------- | -------
+ 0 |  0 |  0 | black       | 000000
+ 0 |  1 |  6 | blue        | 0000f0
+ 0 |  2 |  2 | red         | f00000
+ 0 |  3 |  4 | purple      | 600060
+ 1 |  0 |  9 | orange      | ffa000
+ 1 |  1 | 11 | light cyan  | 00ffff
+ 1 |  2 | 12 | light purple| ff00ff
+ 1 |  3 |  3 | cyan        | 00f0f0
+ 2 |  0 |  8 | brown       | c0a000
+ 2 |  1 | 14 | light blue  | 00a0ff
+ 2 |  2 | 15 | light yellow| ffff00
+ 2 |  3 |  7 | yellow      | d0d000
+ 3 |  0 |  5 | green       | 00a000
+ 3 |  1 | 10 | ligh red    | f08080
+ 3 |  2 | 13 | light green | 00ff00
+ 3 |  3 |  1 | white       | ffffff
