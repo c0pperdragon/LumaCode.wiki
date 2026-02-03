@@ -52,21 +52,21 @@ When connecting the new "lumacode" signal to a normal composite or mono video mo
 
 Here you can see that for every C64 pixel, the lumacode signal contains two half-pixels each with one of 4 possible brightness levels. The combination of two pixels give 16 possibilities for all 16 possible colors of the C64. I have defined the mapping in a way that the total average brightness of both sub-pixels somehow approximates the brightness of the original C64 color. 
 
-first half-pixel | second half-pixel | C64 color | color name | average luminance | Colors used by RGBtoDHMI
--- | -- | -- | ----------- | ------------ | -------
- 0 |  0 |  0 | black       | 0            | 000000
- 0 |  1 |  6 | blue        | 0,166666667  | 1c248d
- 0 |  2 |  2 | red         | 0,333333333  | 73242c
- 0 |  3 |  4 | purple      | 0,5          | 7a2986
- 1 |  0 |  9 | brown       | 0,166666667  | 4c2a00
- 1 |  1 | 11 | dark gray   | 0,333333333  | 3a3a3a
- 1 |  2 | 12 | medium gray | 0,5          | 626262
- 1 |  3 |  3 | cyan        | 0,666666667  | 51ac97
- 2 |  0 |  8 | orange      | 0,333333333  | 7c3c1b
- 2 |  1 | 14 | light blue  | 0,5          | 4f58ce
- 2 |  2 | 15 | light gray  | 0,666666667  | 8d8d8d
- 2 |  3 |  7 | yellow      | 0,833333333  | c3bf48
- 3 |  0 |  5 | green       | 0,5          | 3e902c
- 3 |  1 | 10 | ligh red    | 0,666666667  | a9505a
- 3 |  2 | 13 | light green | 0,833333333  | 7fdc6a
- 3 |  3 |  1 | white       | 1            | ffffff
+first half-pixel | second half-pixel | C64 color | color name | Colors used by RGBtoDHMI
+-- | -- | -- | ----------- | -------
+ 0 |  0 |  0 | black       | 000000
+ 0 |  1 |  6 | blue        | 1c248d
+ 0 |  2 |  2 | red         | 73242c
+ 0 |  3 |  4 | purple      | 7a2986
+ 1 |  0 |  9 | brown       | 4c2a00
+ 1 |  1 | 11 | dark gray   | 3a3a3a
+ 1 |  2 | 12 | medium gray | 626262
+ 1 |  3 |  3 | cyan        | 51ac97
+ 2 |  0 |  8 | orange      | 7c3c1b
+ 2 |  1 | 14 | light blue  | 4f58ce
+ 2 |  2 | 15 | light gray  | 8d8d8d
+ 2 |  3 |  7 | yellow      | c3bf48
+ 3 |  0 |  5 | green       | 3e902c
+ 3 |  1 | 10 | ligh red    | a9505a
+ 3 |  2 | 13 | light green | 7fdc6a
+ 3 |  3 |  1 | white       | ffffff
