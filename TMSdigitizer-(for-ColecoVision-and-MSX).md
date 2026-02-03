@@ -41,21 +41,21 @@ When your machine does not provide a dedicated audio signal besides what is prov
 
 When connecting the new "lumacode" signal to a normal composite or mono video monitor or TV, you will get a grayscale picture where instead of each original pixel, you get two sub-pixels in one of 4 gray levels. I designed the encoding in a way that the average luminance of both sub-pixels roughly resembles the luminance of the original picture.
 
-first half-pixel | second half-pixel | ColecoVision color | color name | average luminance
+first half-pixel | second half-pixel | ColecoVision color | color name | RGB as used by the RGBtoHDMI
 -- | -- | -- | -- | --
-0 | 0 | 0 | transparent | 0
-0 | 1 | 4 | dark blue | 0,166666667
-0 | 2 | 8 | medium red | 0,333333333
-0 | 3 | 9 | light red | 0,5
-1 | 0 | 1 | black | 0,166666667
-1 | 1 | 6 | dark red | 0,333333333
-1 | 2 | 5 | light blue | 0,5
-1 | 3 | 7 | cyan | 0,666666667
-2 | 0 | 12 | dark green | 0,333333333
-2 | 1 | 2 | medium green | 0,5
-2 | 2 | 3 | light red | 0,666666667
-2 | 3 | 14 | gray | 0,833333333
-3 | 0 | 13 | magenta | 0,5
-3 | 1 | 10 | dark yellow | 0,666666667
-3 | 2 | 11 | light yellow| 0,833333333
-3 | 3 | 15 | white | 1
+0 | 0 | 0 | transparent | 000000
+0 | 1 | 4 | dark blue | 5b56d7
+0 | 2 | 8 | medium red | d5685d
+0 | 3 | 9 | light red | f98c81
+1 | 0 | 1 | black | 000000
+1 | 1 | 6 | dark red | b56054
+1 | 2 | 5 | light blue | 8178ea
+1 | 3 | 7 | cyan | 6cdaec
+2 | 0 | 12 | dark green | 3f9f45
+2 | 1 | 2 | medium green | 44b54e
+2 | 2 | 3 | light red | 79ce70
+2 | 3 | 14 | gray | cccccc
+3 | 0 | 13 | magenta | b469b2
+3 | 1 | 10 | dark yellow | ccc366
+3 | 2 | 11 | light yellow| ded18d
+3 | 3 | 15 | white | ffffff
