@@ -23,21 +23,21 @@ Instead of using the extra RCA jack, you can also repurpose the original RF outp
 
 When connecting the new "lumacode" signal to a normal composite or mono video monitor or TV, you will get a grayscale picture where instead of each original pixel, you get two sub-pixels in one of 4 gray levels. I designed the encoding in a way that the average luminance of both sub-pixels roughly resembles the luminance of the original picture.
 
-first half-pixel | second half-pixel | ZX Spectrum color | color name | average luminance
+first half-pixel | second half-pixel | ZX Spectrum color | color name | RGB values used by RGBtoHDMI
 -- | -- | -- | -- | --
-0 | 0 | 0 | black | 0
-0 | 1 | 8 | black 2 | 0,166666667
-0 | 2 | 9 | light blue | 0,333333333
-0 | 3 | 3 | dark purple | 0,5
-1 | 0 | 1 | dark blue | 0,166666667
-1 | 1 | 2 | dark red | 0,333333333
-1 | 2 | 11 | light purple | 0,5
-1 | 3 | 5 | dark cyan | 0,666666667
-2 | 0 | 10 | light red | 0,333333333
-2 | 1 | 4 | dark green | 0,5
-2 | 2 | 13 | light cyan | 0,666666667
-2 | 3 | 14 | light yellow | 0,833333333
-3 | 0 | 12 | light green | 0,5
-3 | 1 | 6 | dark yellow | 0,666666667
-3 | 2 | 7 | gray | 0,833333333
-3 | 3 | 15 | white | 1
+0 | 0 | 0 | black | 000000
+0 | 1 | 8 | black 2 | 000000
+0 | 2 | 9 | light blue | 0000ff
+0 | 3 | 3 | dark purple | d700d7
+1 | 0 | 1 | dark blue | 0000d7
+1 | 1 | 2 | dark red | d70000
+1 | 2 | 11 | light purple | ff00ff
+1 | 3 | 5 | dark cyan | 00d7d7
+2 | 0 | 10 | light red | ff0000
+2 | 1 | 4 | dark green | 00d700
+2 | 2 | 13 | light cyan | 00ffff
+2 | 3 | 14 | light yellow | ffff00
+3 | 0 | 12 | light green | 00ff00
+3 | 1 | 6 | dark yellow | d7d700
+3 | 2 | 7 | gray | d7d7d7
+3 | 3 | 15 | white | ffffff
