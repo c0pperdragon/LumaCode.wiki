@@ -1,4 +1,4 @@
-The MC6847digitizer can be used to modify computers with a MC6847 video chip. This board passively listens to the input signals going into the chip and creates a lumacode signal suitable for pixel-perfect upscaling to HDMI. Upscaling can be done with either an RGBtoHDMI device or maybe other upscalers compatible with this specific signal.
+The MC6847digitizer can be used to modify computers with a MC6847 or MC6847T1 video chip. This board passively listens to the input signals going into the chip and creates a lumacode signal suitable for pixel-perfect upscaling to HDMI. Upscaling can be done with either an RGBtoHDMI device or maybe other upscalers compatible with this specific signal.
 
 ![screenshot](https://github.com/user-attachments/assets/8514abcb-ca5f-4544-aca5-11e37df760f4)
 
@@ -22,15 +22,17 @@ When placing the board make sure to properly align the notch mark with the notch
  
 ![install1](https://github.com/user-attachments/assets/a9c9dfb9-faee-48ef-afd4-ef1212029476)
 
+### Set to MC6847T1 compatibility
+
+If your video chip happens to be a MC6847T1, you need to close the solder jumper JP1. This makes the MC6847digitizer to use the input signals
+in a slightly different way (mainly reversing data bits 0 - 5) and also to support some additional features of this chip,  
+like having a different text font with support for lowercase letters.
+
 ### Repurpose the RF output jack
 
 Before reusing the jack, make sure that all contacts of the inner conductor to the original circuitry are propery disconnected. Sometimes this can be easily done by just cutting a wire. Connect the LUM pad of the MC6847 digitizer to the inner conductor and the GND pad to some convenient GND point nearby. 
 
 ![install2](https://github.com/user-attachments/assets/5e0c6e0a-2e95-4f6d-882b-27e5f50eeb82)
-
-### Alternative character set
-
-If you want you can switch the board to use the character set that was orignally used in the Dragon 200E. This contains lower case characters and some spanish special characters in place of the inverted characters. To use to this set, close the solder jumper JP1.
 
 ## RGBtoHDMI profile 
 
