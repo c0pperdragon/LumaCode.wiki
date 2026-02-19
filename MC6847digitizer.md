@@ -25,8 +25,7 @@ When placing the board make sure to properly align the notch mark with the notch
 ### Set to MC6847T1 compatibility
 
 If your video chip happens to be a MC6847T1, you need to close the solder jumper JP1. This makes the MC6847digitizer to use the input signals
-in a slightly different way (mainly reversing data bits 0 - 5) and also to support some additional features of this chip,  
-like having a different text font with support for lowercase letters.
+in a slightly different way (mainly reversing data bits 0 - 5) and also to support some additional features of this chip, like having a different text font with support for lowercase letters.
 
 ### Repurpose the RF output jack
 
