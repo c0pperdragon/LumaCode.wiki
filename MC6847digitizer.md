@@ -35,7 +35,7 @@ Before reusing the jack, make sure that all contacts of the inner conductor to t
 
 ## RGBtoHDMI profile 
 
-As long as the official (or beta) firmware of the RGBtoHDMI does come with a profile for this machine, you can add these files to your installation on the microSD card:
+As long as the official (or beta) firmware of the RGBtoHDMI does not come with a profile for this machine, you can add these files to your installation on the microSD card:
 
 [rgbtohdmi_mc6847.zip](https://github.com/user-attachments/files/25469215/rgbtohdmi_mc6847.zip)
 
