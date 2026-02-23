@@ -51,17 +51,17 @@ sample 1 | sample 2 | color        | RGB values used by RGBtoHDMI
 -------- | -------- | ------------ | ---------------------------- 
 0        | 0        | blanking     | 000000
 0        | 1        | black        | 000000
-0        | 2        | red          | E2200A
-0        | 3        | light orange | CDBBAA
-1        | 0        | dark orange  | 442000
-1        | 1        | dark green   | 003000
-1        | 2        | blue         | 0320FF
-1        | 3        | buff         | CDDBE0
-2        | 0        | orange       | CD9933
-2        | 1        | magenta      | CB39E2
-2        | 2        | cyan         | 16D0E2
+0        | 2        | red          | 9A3236
+0        | 3        | light orange | FFB700
+1        | 0        | dark orange  | 6B2700
+1        | 1        | dark green   | 0D3A06
+1        | 2        | blue         | 4C3AB4
+1        | 3        | buff         | BFC8AD
+2        | 0        | orange       | D47F00
+2        | 1        | magenta      | C84EF0
+2        | 2        | cyan         | 41AF71
 2        | 3        |              |
-3        | 0        | green        | 1CD510
-3        | 1        | yellow       | E2DB0f
+3        | 0        | green        | 30D200
+3        | 1        | yellow       | C1E500
 3        | 2        |              |
 3        | 3        |              |
