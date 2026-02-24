@@ -49,8 +49,9 @@ For every pixel of the NES, the Lumacode signal contains 3 samples. With 4 luma 
 
 A lesser known feature of the NES are the 3 color emphasis bits by which the programmer can additionally modify these colors by boosting either of the R,G,B channels. This emphasis bits are normally used to affect the whole screen so it is not necessary to transfer it on a per-pixel basis. Conveniently, several of the 64 colors indizes only show a black color, so these values can be used to modify the emphasis bits. The modified bits will be in effect until further modification.
 
-This is the full encoding scheme. All colors signified as "black" are always black, regardles of the emphasis bits. Emphasis is calculated using the values from the list in this way: For any active emphasis bit, the corresponding color channel gets boosted by a factor of 1.2 and the other two channels get diminished by a factor of 0.65. If multiple bits are active, the effects are cumulative. So for example if R and G are emphasised, the R and G channels are multiplied by 1.2*0.65 = 0.78 and B is multiplied by 0.42. If all three bits are set, all channels are multiplied by 0.51.
- 
+Emphasis is calculated using the default RGB values in this way: For any active emphasis bit, the corresponding color channel gets boosted by a factor of 1.2 and the other two channels get diminished by a factor of 0.65. If multiple bits are active, the effects are cumulative. So for example if R and G are emphasised, the R and G channels are multiplied by 1.2*0.65 = 0.78 and B is multiplied by 0.42. If all three bits are set, all channels are multiplied by 0.51.
+
+This is the full encoding scheme. All colors signified as "black" are always black, regardles of the emphasis bits.  
 sample 1 | sample 2 | sample 3 | raw index | NES color | emphasis  | default RGB
 -------- | -------- | -------- | --------- | --------- | --------- | -----------
 0        | 0        | 0        | 0         | black     | off       | 000000
