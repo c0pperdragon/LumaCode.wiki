@@ -1,6 +1,8 @@
 The TEDdigitizer is a small modification board for the C16 and Plus/4 home computers. It can be installed by putting it between the TED chip and its socket and connecting the output to the existing RF jack. Using a compatible upscaler (the 
 [RGBtoHDMI](https://github.com/hoglet67/RGBtoHDMI/wiki) for example), you get pixel-perfect HDMI. 
 
+<img width="960" height="540" alt="capture1" src="https://github.com/user-attachments/assets/83da80e7-2c9d-4e2f-9f58-d13691cc7fc8" />
+
 ## Mod kit contents
 
 The kit contains the FPGA board and a cable with clips for solderless installation.
@@ -9,7 +11,7 @@ The kit contains the FPGA board and a cable with clips for solderless installati
 
 ## Theory of operation
 
-The TEDdigitizer listens to the digital signals that run between the TED and the rest of the system. From this information it can extrapolate what the TED intends to show on the screen and it creates a lumacode signal that encodes all pixels in a form that then be losslessly upscaled to HDMI. This signal is similar to a standard video signal but color is encoded in a different way. For checking if the TEDdigiitzer itself works, you can feed this lumacode signal into any TV with a standard composite video input. The picture will be black&white with fine vertical stripes that encode the colors.
+The TEDdigitizer listens to the digital signals that run between the TED and the rest of the system. From this information it can extrapolate what the TED intends to show on the screen and it creates a lumacode signal that encodes all pixels in a form that then be losslessly upscaled to HDMI. 
 
 ## Installation in a C16
 
