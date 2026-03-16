@@ -1,7 +1,7 @@
 The TEDdigitizer is a small modification board for the C16 and Plus/4 home computers. It can be installed by putting it between the TED chip and its socket and connecting the output to the existing RF jack. Using a compatible upscaler (the 
 [RGBtoHDMI](https://github.com/hoglet67/RGBtoHDMI/wiki) for example), you get pixel-perfect HDMI. 
 
-<img width="960" height="540" alt="capture1" src="https://github.com/user-attachments/assets/83da80e7-2c9d-4e2f-9f58-d13691cc7fc8" />
+<img width="682" height="462" alt="capture2" src="https://github.com/user-attachments/assets/484bdb5c-ed74-4622-ad3a-03535af50f8c" />
 
 ## Mod kit contents
 
