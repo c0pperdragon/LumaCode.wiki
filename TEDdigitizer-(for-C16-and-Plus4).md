@@ -42,8 +42,10 @@ metal strip that is in contact with the TED.
 
 ## RGBtoHDMI profiles
 
-Currently the RGBtoHDMI does not yet support the TEDdigitizer out of the box. After installing the latest software (Beta66), you need to add a few extra files to the micro SDcard.
+Currently the RGBtoHDMI does not yet support the TEDdigitizer out of the box. After installing the latest software (Beta66), you need to add a few extra files to the micro SDcard:
+
 [ted_extrafiles.zip](https://github.com/user-attachments/files/26028315/ted_extrafiles.zip)
+
 Just copy the contents of this archive on top of the existing installation.
 
 
