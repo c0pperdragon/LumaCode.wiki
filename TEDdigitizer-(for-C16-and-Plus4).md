@@ -44,9 +44,9 @@ metal strip that is in contact with the TED.
 
 The TED has a color palette of 16 different hues, each with 8 possible luminance levels. The total number of colors is not 128 as you would expect, but 121 as all colors with the hue "black" are just black regardless of what luminance is selected. To encode this colors, 7 bits are needed per pixel (4 for hue, 3 for luminance). 
 
-The way lumacode works, 2 bits are transfered with each sample. So in order to transfer 7 bits, 4 samples are be needed, wasting one bit. But because there is the possibility to create additional colors on PAL machines with a very sophisticated hack, this spare bit comes just handy to encode these additional colors. On NTSC machines, this bit is indeed unused.
+The way lumacode works, 2 bits are transfered with each sample. So in order to transfer 7 bits, 4 samples are needed, wasting one bit. But because there is the possibility to create additional colors on PAL machines with a very sophisticated hack, this spare bit comes just handy to encode these additional colors. On NTSC machines, this bit is indeed unused.
 
-To keep data transfer speed just low enough for the lumacode specification (21.5 samples/second maximum), more time in each scanline is used for data transfer than usual. This reduces the length of the sync pulses and it is also only possible to transfer the color of only a very small strip of border.
+To keep data transfer speed just low enough for the lumacode specification (21.5 samples/second maximum), more time in each scanline is dedicated to data transfer than usual. This reduces the length of the sync pulses and it is also only possible to transfer the color of only a very small strip of border.
  
 PAL RGB values used by the RGBtoHDMI
 Lum|Hue:0 | 1    | 2    | 3    | 4    | 5    | 6    | 7    | 8    | 9    | 10   | 11   | 12   | 13   | 14   | 15   
