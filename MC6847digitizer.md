@@ -62,8 +62,8 @@ sample 1 | sample 2 | color        | RGB values used by RGBtoHDMI
 2        | 0        | orange       | D47F00
 2        | 1        | magenta      | C84EF0
 2        | 2        | cyan         | 41AF71
-2        | 3        |              |
+2        | 3        |              | 000000
 3        | 0        | green        | 30D200
 3        | 1        | yellow       | C1E500
-3        | 2        |              |
-3        | 3        |              |
+3        | 2        |              | 000000
+3        | 3        |              | 000000
