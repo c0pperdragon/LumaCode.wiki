@@ -1,6 +1,13 @@
 
 LumaCode is an interface standard for transfering digital video data from retro computers. Its main application is to be used for machines that do not already expose the video signal in a digitally usable form. Because of its simplicity, the necessary hardware to generate the LumaCode signal for a specific machine can be made quite cheaply. The main effort to translate this signal to something to be used for an actual monitor or TV can then be done by an external upscaler. This upscaler is probably more expensive but can be shared by multiple retro computers.
 
+## Upscalers that support lumacode
+Currently there are two uptions to process the lumacode signal. 
+* RGBtoHDMI 
+This is an open-source device that uses a Raspberry Pi Zero together with a custom add-on board. Output is very compatible with all types of monitors and adds only a few milliseconds of lag to the picture. Can be obtained from my shop at c0pperdragon.com.
+* OSSC
+Also an open-source device that is capable of processing a very wide range of retro video signals. By now it can also decode all existing types of lumacode using its latest firmware. Various vendors sell complete devices. 
+
 ## Mechanical interface
 
 Machines supporting LumaCode output provide a standard RCA (a.k.a. Cinch) jack somewhere on their exterior. In many cases this can be a re-purposed RF output jack which has become obsolete long ago anyway. In other cases an extra RCA jack needs to be added. I strongly recommend to use the color black to denote Lumacode whenever possible.
