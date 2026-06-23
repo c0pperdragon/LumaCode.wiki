@@ -4,15 +4,12 @@ the relevant signals inside the machine and re-creating the intended video outpu
 <img width="840" height="524" alt="mario_brothers" src="https://github.com/user-attachments/assets/2b7f5f3c-5739-4727-a728-6babef277a75" />
 
 ## Mod kit
-The kit consists of the board that sits under the MARIA chip, and a cable with a detachable RCA jack.
-
-![kit](https://github.com/user-attachments/assets/f05cf3d7-93b7-4fbb-9d47-d352480e259c)
+The kit consists of the board that sits under the MARIA chip, and a detachable cable with crocodile clips.
 
 ## Installation
 After removing the MARIA chip, insert the mod board in its socket and put the MARIA on top (look at the notch to get the orientation right).
 
-Use the RCA jack to bring the lumacode signal to a convient location either on the case or maybe in the spot where the
-RF modulator normally sits, reusing the holes in the case.
+Use the included cable to bring the lumacode signal to a convient location. My suggestion is to re-use the RCA jack on the RF modulator. For this, you need to disconnect the inner lead of the jack from the rest of the system and clip the crocodile clips to it. Or, you could also add a new RCA socket to the case (then you would need to drill a hole) and bring out the signal in this way.
 
 For a complete solution audio also needs to be taken care of. You will need to use your own judgement on how to do this as this is
 not in the scope of this instructions. There are some YouTube tutorials available as well as commercial products.
