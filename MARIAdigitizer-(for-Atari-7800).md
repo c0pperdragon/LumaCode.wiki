@@ -9,7 +9,7 @@ The kit consists of the board that sits under the MARIA chip, and a detachable c
 ## Installation
 After removing the MARIA chip, insert the mod board in its socket and put the MARIA on top (look at the notch to get the orientation right).
 
-Use the included cable to bring the lumacode signal to a convient location. My suggestion is to re-use the RCA jack on the RF modulator. For this, you need to disconnect the inner lead of the jack from the rest of the system and clip the crocodile clips to it. Or, you could also add a new RCA socket to the case (then you would need to drill a hole) and bring out the signal in this way.
+Use the included cable to bring the lumacode signal to a convenient location. My suggestion is to re-use the RCA jack on the RF modulator. For this, you need to disconnect the inner lead of the jack from the rest of the system and clip the crocodile clips to it. Or, you could also add a new RCA socket to the case (then you would need to drill a hole) and bring out the signal in this way.
 
 For a complete solution audio also needs to be taken care of. You will need to use your own judgement on how to do this as this is
 not in the scope of this instructions. There are some YouTube tutorials available as well as commercial products.
