@@ -6,7 +6,7 @@
 
 ### Table of contents
 * [Overview](Overview)
-* [RGBtoHDMI](RGBtoHDMI-Mono-&-Lumacode)
+* [RGBtoHD](RGBtoHD-Mono-&-Lumacode)
 * [4BITdigitizer](4BITdigitizer)
 * [G7000digitizer](G7000digitizer)
 * [GTIAdigitizer (for Atari 8-bit)](GTIAdigitizer-(for-Atari-8bit))
