@@ -1,4 +1,4 @@
-The ULAdigitizer is a small add-on board that can be installed into a ZX Spectrum microcomputer to produce a Lumacode signal. This signal contains all the information of the video screen in a semi-digital form that can be losslessly processed. In conjunction with an RGBtoHDMI upscaler or some other compatible device, this will create a pixel-perfect display.
+The ULAdigitizer is a small add-on board that can be installed into a ZX Spectrum microcomputer to produce a Lumacode signal. This signal contains all the information of the video screen in a semi-digital form that can be losslessly processed. In conjunction with a compatible upscaler device, this will create a pixel-perfect digital display.
 
 ![screenshot](https://github.com/c0pperdragon/LumaCode/assets/10912724/c44da364-8a31-42c3-aa2d-4a9cce16abaf)
 
