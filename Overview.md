@@ -3,10 +3,12 @@ LumaCode is an interface standard for transfering digital video data from retro 
 
 ## Upscalers that support lumacode
 Currently there are two uptions to process the lumacode signal. 
-* RGBtoHDMI 
-This is an open-source device that uses a Raspberry Pi Zero together with a custom add-on board. Output is very compatible with all types of monitors and adds only a few milliseconds of lag to the picture. Can be obtained from my shop at c0pperdragon.com.
+* RGBtoHD 
+This is my implementaiton of an open-source device that uses a Raspberry Pi Zero together with a custom add-on board. Output is very compatible with all types of monitors and adds only a few milliseconds of lag to the picture. Can be obtained from my shop at c0pperdragon.com.
 * OSSC
 Also an open-source device that is capable of processing a very wide range of retro video signals. By now it can also decode all existing types of lumacode using its latest firmware. Various vendors sell complete devices. 
+* RetroTINK 4K
+As of this writing, the latest firmware of the RetroTINK 4K supports some variants of lumacode, with others being still experimental.
 
 ## Mechanical interface
 
@@ -33,17 +35,6 @@ The bits of multiple sample points can be joined (high bits first) to form a lon
 
 I specifically designed this interface and all modification boards for ease of installation. So most things I build can be installed and wired up without soldering. Some cutting of wires may be required but nothing that requires specialized tools or knowledge. In the few cases where it was not possible in any other way, soldering is actually required. But there I tried to keep the necessary skill level as low as possible.
 
-## Wiring up the RGBtoHDMI
-To connect the LumaCode to an RGBtoHDMI upscaler with 6-pin analog input, you need an 
-[adapter cable](https://www.tindie.com/products/c0pperdragon/lumacode-cable-for-rgbtohdmi/) that converts RCA to 6-pin female IDC. Note that pre-existing RCA adapter cables may not work, as this new one has the input signal connected to both the Y and the SYNC pins. This is needed to allow the RGBtoHDMI to distinguish between 4 luma levels. In contrast it is perfectly OK to use this new cable for other mono computers, as there the SYNC input is ignored anyway.
-
-Another option is the [RGBtoHDMI Mono & LumaCode](https://github.com/c0pperdragon/LumaCode/wiki/RGBtoHDMI-Mono-&-Lumacode)
-that is a variant of the RGBtoHDMI that already comes with an integrated or provided cable. 
-
-More details on the RGBtoHDMI project itself can be found at: https://github.com/hoglet67/RGBtoHDMI/wiki
 
 ## Where to buy
 I sell my own designs and related stuff on my [own store](https://c0pperdragon.com).
-
-There are also other people building and selling RGBtoHDMI related parts, that may have some LumaCode mod kits
-in stock as well. Have a look at the [distributor list](https://github.com/hoglet67/RGBtoHDMI/wiki/Assembled-boards-for-sale).
