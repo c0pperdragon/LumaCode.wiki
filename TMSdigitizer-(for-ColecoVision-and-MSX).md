@@ -1,4 +1,4 @@
-The TMSdigitizer is a small add-on board that can be installed into any machine that uses a TMS9918A/TMS9928A/TMS9929A graphics chip to produce a Lumacode signal. This signal contains all the information of the video screen in a semi-digital form that can be losslessly processed. In conjunction with an RGBtoHDMI upscaler or some other compatible device, this will create a pixel-perfect display.
+The TMSdigitizer is a small add-on board that can be installed into any machine that uses a TMS9918A/TMS9928A/TMS9929A graphics chip to produce a Lumacode signal. This signal contains all the information of the video screen in a semi-digital form that can be losslessly processed. In conjunction with a compatible upscaler device, this will create a pixel-perfect digital display.
 
 ![donkeykong](https://github.com/c0pperdragon/LumaCode/assets/10912724/381b642c-f30d-473d-bb93-be3305d43500)
 
