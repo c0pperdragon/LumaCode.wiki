@@ -1,4 +1,4 @@
-The TIAdigitizer is a small add-on board that can be installed into an Atari 2600 console to produce a Lumacode signal. This signal contains all the information of the video screen in a semi-digital form that can be losslessly processed. In conjunction with an RGBtoHDMI upscaler or some other compatible device, this will create a pixel-perfect display.
+The TIAdigitizer is a small add-on board that can be installed into an Atari 2600 console to produce a Lumacode signal. This signal contains all the information of the video screen in a semi-digital form that can be losslessly processed. In conjunction with an compatible upscaler, this will create a pixel-perfect digital display.
 
 ![pitfall](https://github.com/c0pperdragon/LumaCode/assets/10912724/5b8f358a-f30c-4cef-9c7f-4e9dd72a12d5)
 
