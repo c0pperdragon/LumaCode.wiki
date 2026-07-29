@@ -1,5 +1,5 @@
 This board can be installed into a vintage Intellivision game console to create a lumacode representation of the display. This 
-lumacode signal can be processed with a compatible upscaler to deliver a pixel-perfext HDMI display.
+lumacode signal can be processed with a compatible upscaler to deliver a pixel-perfext digital display.
 
 ![frogbog](https://github.com/user-attachments/assets/4281310d-ad89-4307-80e6-dd58b5678445)
 
