@@ -1,5 +1,4 @@
-The VIC-II-dizer is a small modification board for the C64 home computer. It can be easily (without soldering) installed by putting it between the VIC-II and its socket and connecting the output to the existing RF jack. Using a compatible upscaler (the 
-[RGBtoHDMI](https://github.com/hoglet67/RGBtoHDMI/wiki) for example), you get pixel-perfect HDMI. 
+The VIC-II-dizer is a small modification board for the C64 home computer. It can be easily (without soldering) installed by putting it between the VIC-II and its socket and connecting the output to the existing RF jack. Using a compatible upscaler you get a pixel-perfect digital display. 
 
 ![screenshot](https://user-images.githubusercontent.com/10912724/231165475-6356482d-f97f-48d3-b00f-6e03f0fae6d6.jpg)
 
