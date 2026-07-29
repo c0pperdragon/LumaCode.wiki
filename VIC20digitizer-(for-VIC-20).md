@@ -1,4 +1,4 @@
-The VIC20digitizer is a small modification board for the VIC 20 home computer. It can be easily (without soldering) installed by putting it between the VIC and its socket and connecting the output to an RCA jack that needs to be installed in a convenient spot in the case. Using a Lumacode-compatible upscaler (the [RGBtoHDMI](https://github.com/hoglet67/RGBtoHDMI/wiki) for example), you get pixel-perfect HDMI.
+The VIC20digitizer is a small modification board for the VIC 20 home computer. It can be easily (without soldering) installed by putting it between the VIC and its socket and connecting the output to an RCA jack that needs to be installed in a convenient spot in the case. Using a Lumacode-compatible upscaler you get a pixel-perfect digital display.
 
 ![capture28](https://github.com/c0pperdragon/LumaCode/assets/10912724/d610e4e4-ec85-4fff-887e-81633f3ef8ae)
 
