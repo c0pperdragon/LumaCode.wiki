@@ -35,6 +35,20 @@ A/V cable   | on output port    | active         | 75 ohm termination on video
 
 This auto-detection should work for most cases. One exception could be a head-set with a microphone on the "sleeve" contact. This could be miss-detected as having no cable connected and audio will come from the internal speakers.
 
+## Power consumption
+
+When the Gameboy is powered from batteries, power consumption is an important issue. These are my measurements of power draw directly from the batteries.
+
+configuration               | power draw without any cartridge 
+--------------------------- | -------------------------------- 
+original, no mod installed  | 40 mA
+no display detected         | 47 mA
+display active              | 63 mA
+
+A game cartridge will increase the power consumption, but this will depend on the type of cartridge. My flash-based univeral cartridge already draws about 60 mA by itself. 
+
+The battery live will not be dramatically reduced by the mere presence of the mod when not actually using the video output. For longer game sessions using the video output on an external display, you should consider using a power supply, as you are already stationary anyway.
+
 ## Installation
 
 ### Ribbon cables
