@@ -12,8 +12,8 @@ The stereo output port is replaced by a socket of the same size but with one mor
 contact | signal
 ------- | -----------
 tip     | audio left
-1. ring | audio right
-2. ring | ground
+ring 1  | audio right
+ring 2  | ground
 sleeve  | video
 
 ### Video signal 
