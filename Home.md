@@ -8,6 +8,7 @@
 * [Overview](Overview)
 * [RGBtoHD](RGBtoHD-Mono-&-Lumacode)
 * [4BITdigitizer](4BITdigitizer)
+* [Gameboy480p](Gameboy480p)
 * [G7000digitizer](G7000digitizer)
 * [GTIAdigitizer (for Atari 8-bit)](GTIAdigitizer-(for-Atari-8bit))
 * [MARIAdigitizer (for Atari 7800)](MARIAdigitizer-(for-Atari-7800))
