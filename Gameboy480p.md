@@ -53,7 +53,7 @@ Then unscrew the audio connector board and desolder the 4 cables.
 
 ### Solder in the mod board
 
-Put the mod board in the place of the original audio board. Be careful to not lose the mounting bracket in the process. Solder the 4 wires that were attached tot he original board to the mod board in the exact same positions. Do not yet scree the board to the case, you will still need to access the timmer potentiometer later.
+Put the mod board in the place of the original audio board. Be careful to not lose the mounting bracket in the process. Solder the 4 wires that were attached to he original board now to the mod board in the exact same positions. Do not yet screw the board to the case, you will still need to access the timmer potentiometer later.
 
 <img alt="placement" src="https://github.com/user-attachments/assets/44e80a24-852c-4310-acec-0e16fa884365" />
 
