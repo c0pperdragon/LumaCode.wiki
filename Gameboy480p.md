@@ -9,7 +9,7 @@ The stereo output port is replaced by a socket of the same size but with one mor
 
 ### Pin assignment of the tip-ring-ring-sleeve connector 
 contact | signal
---------+---------
+--------|------------
 tip     | audio left
 1. ring | audio right
 2. ring | ground
@@ -27,7 +27,7 @@ My reason for using 480p and not 240p is that the Gameboy's vertical resolution 
 To allow using the Gameboy as usual, the mod detects what is plugged into the A/V port and adjusts operation accordingly.
 
 mode        | audio             | video          | detected by
-------------+-------------------+----------------+--------------------------------
+------------|-------------------|----------------|--------------------------------
 no cable    | internal speaker  | off            | video is not terminated
 headphones  | on output port    | off            | short between video and ground
 A/V cable   | on output port    | on S of socket | 75 ohm termination on video
@@ -38,6 +38,7 @@ This auto-detection should work for most cases. One exception could be a head-se
 
 ### Ribbon cables
 The mod board comes with 2 3-wire ribbon cables that need to be soldered to the board in a preparatory step. Solder from the bottom side as show in the picture. 
+
 <img alt="cables" src="https://github.com/user-attachments/assets/c888aa8d-27de-46a1-9e71-8c324f5254fa" />
 
 ### Remove existing audio board
@@ -46,5 +47,6 @@ To open the Gameboy, you will probaby need a specific screwdriver that was inven
 After opening the Gameboy (there are also screws inside the battery compartement) you don't need to detach the top and bottom parts. You can just flip it open a little to access everything you need. I prefer to not disconnect the flat cable because I am afraid that the contacts are brittle after this time.   
 
 Then unscrew the audio connector board and desolder the 4 cables.
+
 <img alt="removed" src="https://github.com/user-attachments/assets/2794c0cd-6ee5-4d98-b650-a68c479f60bc" />
 
