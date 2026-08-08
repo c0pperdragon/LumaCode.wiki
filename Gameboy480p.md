@@ -29,9 +29,9 @@ To allow using the Gameboy as usual, the mod detects what is plugged into the A/
 
 mode        | audio             | video          | detected by
 ----------- | ----------------- | -------------- | -------------------------------
-no cable    | internal speaker  | off            | video is not terminated
-headphones  | on output port    | off            | short between video and ground
-A/V cable   | on output port    | on S of socket | 75 ohm termination on video
+no cable    | internal speaker  | disabled       | video is not terminated
+headphones  | on output port    | disabled       | short between video and ground
+A/V cable   | on output port    | active         | 75 ohm termination on video
 
 This auto-detection should work for most cases. One exception could be a head-set with a microphone on the "sleeve" contact. This could be miss-detected as having no cable connected and audio will come from the internal speakers.
 
@@ -50,4 +50,22 @@ After opening the Gameboy (there are also screws inside the battery compartement
 Then unscrew the audio connector board and desolder the 4 cables.
 
 <img alt="removed" src="https://github.com/user-attachments/assets/2794c0cd-6ee5-4d98-b650-a68c479f60bc" />
+
+### Solder in the mod board
+
+Put the mod board in the place of the original audio board. Be careful to not lose the mounting bracket in the process. Solder the 4 wires that were attached tot he original board to the mod board in the exact same positions. Do not yet scree the board to the case, you will still need to access the timmer potentiometer later.
+
+<img alt="placement" src="https://github.com/user-attachments/assets/44e80a24-852c-4310-acec-0e16fa884365" />
+
+### Solder the data lines. 
+
+<img alt="data" src="https://github.com/user-attachments/assets/8ba6a89d-c17a-4f49-8658-cf6fa736ef70" />
+
+### Solder power and the oscillator
+
+<img alt="power_and_osc" src="https://github.com/user-attachments/assets/640def8d-fe0b-4726-9e3c-8c1fc4525767" />
+
+### Calibrate the oscillator input (optional)
+
+<img alt="calibrating" src="https://github.com/user-attachments/assets/c554a0cd-82fc-4e28-ab16-f10042adfad6" />
 
