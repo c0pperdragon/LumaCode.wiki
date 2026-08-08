@@ -8,8 +8,9 @@ the audio.
 The stereo output port is replaced by a socket of the same size but with one more connection (a TRRS jack instead of the TRS). The pinout is the same as for the A/V port on a Raspberry Pi. Unfortunately, many other devices also use a TRRS jack and their pinouts vary pretty unpredictably. Cables and adapters are available with sometimes no or wrong documentation, so be extra careful on what to buy. A wrong cable will not do any damage, but will just not work.
 
 ### Pin assignment of the tip-ring-ring-sleeve connector 
+
 contact | signal
---------|------------
+------- | -----------
 tip     | audio left
 1. ring | audio right
 2. ring | ground
@@ -27,7 +28,7 @@ My reason for using 480p and not 240p is that the Gameboy's vertical resolution 
 To allow using the Gameboy as usual, the mod detects what is plugged into the A/V port and adjusts operation accordingly.
 
 mode        | audio             | video          | detected by
-------------|-------------------|----------------|--------------------------------
+----------- | ----------------- | -------------- | -------------------------------
 no cable    | internal speaker  | off            | video is not terminated
 headphones  | on output port    | off            | short between video and ground
 A/V cable   | on output port    | on S of socket | 75 ohm termination on video
