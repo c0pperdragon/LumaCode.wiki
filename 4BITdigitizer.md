@@ -45,8 +45,8 @@ The second relevant IC (for some extra signal encoding) has always 16 pins, as f
 
 The lumacode signal and its GND can be taken from the LUM and GND pads and brought out of the case using some RCA connector (I propose a black one).
 
-Machine variant | Signal     |  IC                   pin  
-----------------|------------|--------------------|--------
+Machine variant | Signal     |  IC                |  pin  
+--------------- | ---------- | ------------------ | -------
 both            | CLK        |  main video chip   |   1
 NTSC            | SYN        |  main video chip   |   5
 PAL             | SYN        |  encoder chip      |   8
