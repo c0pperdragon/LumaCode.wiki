@@ -67,19 +67,39 @@ Then unscrew the audio connector board and desolder the 4 cables.
 
 ### Solder in the mod board
 
-Put the mod board in the place of the original audio board. Be careful to not lose the mounting bracket in the process. Solder the 4 wires that were attached to he original board now to the mod board in the exact same positions. Do not yet screw the board to the case, you will still need to access the timmer potentiometer later.
+Put the mod board in the place of the original audio board. Be careful to not lose the mounting bracket in the process. Solder the 4 wires that were attached to he original board now to the mod board in the exact same positions. Do not yet screw the board to the case, you will still need to access the trimmer potentiometer later.
 
 <img alt="placement" src="https://github.com/user-attachments/assets/44e80a24-852c-4310-acec-0e16fa884365" />
 
 ### Solder the data lines. 
 
+The signal marked on the mod board with DATA1, DATACLK, DATA0 need to be connected to the three test point contacts as shown on the picture. 
+I think this test points are universaly available on all board variants of the original Gameboy.
+
 <img alt="data" src="https://github.com/user-attachments/assets/8ba6a89d-c17a-4f49-8658-cf6fa736ef70" />
 
 ### Solder power and the oscillator
 
+Your board layout may be different to the picture here. To find where to pick up GND and 5V, you could use a multimeter. These power rails are 
+basically accessible everywhere on the board.
+
+It is a bit more tricky to determine from where to get the 4.194 MHz clock signal. On my picture, the wire that connects to it is the one 
+half hidden by the other wire (sorry for the bad pictures). If your board looks different, and you also do not have access to an oscilloscope 
+to find the signal, you may try to touch the cable to various solder points in the area when the device is connected and running and see
+if you get a video signal.
+If you do have an oscilloscope, you can find 2 points that have the clock, but one will have a stronger signal. This is where you need to connect 
+the wire.
+
 <img alt="power_and_osc" src="https://github.com/user-attachments/assets/640def8d-fe0b-4726-9e3c-8c1fc4525767" />
 
 ### Calibrate the oscillator input (optional)
+
+The mod uses the 4.194 MHz clock to generate its output signal with a 8.388 MHz pixel clock. It can do this only by using both
+the rising and falling edge of the input clock. In order to get equally long even and odd pixels, there may be some calibration of the
+input clock comparator necessary. This can be done with a screwdriver to slightly adjust the potentiometer on the mod board. Use the 
+video output on the monitor to get all pixels equally long. You can look at the ® on the start screen of the Gameboy that is visible
+when no cartridge is present. The individual pixels on the diagonal line should all look identical.
+Alternatively you can use an oscilloscope to check the video output where every pixel should be present for a multiple of 120ns.
 
 <img alt="calibrating" src="https://github.com/user-attachments/assets/c554a0cd-82fc-4e28-ab16-f10042adfad6" />
 
