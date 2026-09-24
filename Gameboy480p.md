@@ -3,6 +3,13 @@ the audio.
 
 <img alt="screen" src="https://github.com/user-attachments/assets/49e40755-468b-4ebd-8df2-8a4121a97bb7" />
 
+## Mod kit 
+
+The kit consists of a small PCB with a 3.5mm TRRS jack that replaces the existing headphone output jack together with some wires and a mounting bracket.
+
+<img width="3264" height="1472" alt="kit" src="https://github.com/user-attachments/assets/80ee3b5e-1040-4e6c-a94a-7bb48fbba091" />
+
+
 ## Output port
 
 The stereo output port is replaced by a socket of the same size but with one more connection (a TRRS jack instead of the TRS). The pinout is the same as for the A/V port on a Raspberry Pi. Unfortunately, many other devices also use a TRRS jack and their pinouts vary pretty unpredictably. Cables and adapters are available with sometimes no or wrong documentation, so be extra careful on what to buy. A wrong cable will not do any damage, but will just not work.
