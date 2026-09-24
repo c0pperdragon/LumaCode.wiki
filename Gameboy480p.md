@@ -103,3 +103,7 @@ Alternatively you can use an oscilloscope to check the video output where every 
 
 <img alt="calibrating" src="https://github.com/user-attachments/assets/c554a0cd-82fc-4e28-ab16-f10042adfad6" />
 
+### Final
+
+Screw the mod board and the bracked to the device case using the original screws. Close the case and screw everything together as it was. You could consider marking the headphone port to know it now provides video as well.
+
