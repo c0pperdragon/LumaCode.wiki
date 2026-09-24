@@ -5,7 +5,8 @@ the audio.
 
 ## Mod kit 
 
-The kit consists of a small PCB with a 3.5mm TRRS jack that replaces the existing headphone output jack together with some wires and a mounting bracket.
+The kit consists of a small PCB with a 3.5mm TRRS jack that replaces the existing headphone output jack together with some wires and a mounting bracket
+(already sitting on the PCB in this picture).
 
 <img alt="kit" src="https://github.com/user-attachments/assets/80ee3b5e-1040-4e6c-a94a-7bb48fbba091" />
 
