@@ -28,8 +28,12 @@ lumacode to create HDMI. One possibility is the RGBtoHDMI Mono & Lumacode.
 
 Currently the RGBtoHDMI software does not support the 7800 mode out of the box. You need to add a few extra files 
 to the SDcard in the RGBtoHDMI: 
-[atari7800_extra_files.zip](https://github.com/user-attachments/files/23003098/atari7800_extra_files.zip)
+[mariadigitizer_extra_autoswitch.zip](https://github.com/user-attachments/files/32761299/mariadigitizer_extra_autoswitch.zip)
 Copy the content of the archive directly on top of the files of the usual RGBtoHDMI software.
+
+This latest version also contains profiles (the MARIAdigitizer_14.xxx MHz) that allow for autoswitching between 2600 and 7800 mode.
+For this to work, you need to know which exact crystal is installed in your machine and chose the according profile. 
+If this whole  autoswitching does not work reliably, you can fall back to the dedicated Atari 2600 and Atari 7800 profiles.
 
 ## Details on color encoding
 
