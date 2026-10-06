@@ -27,6 +27,11 @@ current mode. Use short presses to move through options and long presses to star
 ### Calibration
 
 Due to manufacturing variances, you may have to tweak some of the parameters to receive the input signal without noise. 
-These are a voltage 
+These are "VOLTAGE LEVEL" and "PHASE OFFSET". When calibrating these values, you best determine where the points are where
+the signal starts to get noisy on either side and then set the value to the middle.
 
+### Firmware update
 
+When a new firmware is available, you can use a PC or Mac to easily install the firmware on the LumaDecoder. The firmware is just a single
+file you will be able to download on this page. 
+The LumaDecoder has a hidden push button beneath a small hole in the case. You need to use some thin object (toothpick, match, paperclip, etc.) to keep the button pressed while pluggin the USB cable into the PC/Mac. The LumaDecoder will present itself as a USB drive to the host computer. Then just drop the firmware file into the root folder and the LumaDecoder will install and directly start this firmware.
