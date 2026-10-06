@@ -7,6 +7,7 @@
 ### Table of contents
 * [Overview](Overview)
 * [RGBtoHD](RGBtoHD-Mono-&-Lumacode)
+* [LumaDecoder](LumeDecoder)
 * [4BITdigitizer](4BITdigitizer)
 * [G7000digitizer](G7000digitizer)
 * [GTIAdigitizer (for Atari 8-bit)](GTIAdigitizer-(for-Atari-8bit))
