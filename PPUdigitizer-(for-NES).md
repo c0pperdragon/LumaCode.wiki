@@ -5,6 +5,11 @@ The PPUdigitizer is a small modification board for the NES game console. It will
 ## Compatibility
 The current release of the board supports the PAL variants of the PPU, as well as most NTSC variants. NTSC support was developed and tested with the most common 2C02G. When the board detects NTSC, it assumes this PPU type and expects some very specific (buggy) behaviour. In case of other NTSC variants, where this behaviour is different (not buggy anymore), some visual glitches may appear. I expect this to happen for example in the game Bubble Bobble when more than 4 objects (players, enemies, bubbles) are on the same horizontal line. 
 
+## Use alongside a NESRGB
+The board can be installed alongside an existing NESRGB installation. But for NTSC machines, you need to disable the sync fix feature 
+of the NESRGB, as it will interfere with the working of the PPUdigitizer and causes it to show garbage data. 
+Since version 5 of the NESRGB, the synx fix can be disabled from the menu, for earlier models with a solder jumper (J10).
+
 ## Mod kit contents
 The mod kit contains the FPGA board and a length of two-write cable to solder it to the RF output jack. 
 
