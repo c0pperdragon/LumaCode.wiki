@@ -18,6 +18,36 @@ To avoid using  the RF signal altogether, consider installing an A/V mod. Please
 
 There is a [great video](https://www.youtube.com/watch?v=12d2WdSuGCs) from Mark showing how to do this installation.
 
+## Fix for sync problems with the OSSC, RetroTINK
+
+Unfortunately, the Intellivision creates a sync signal that some upscalers can not process. The simple STICdigitizer circuit directly uses
+this sync to create lumacode from, and these upscalers can also not handle this, either.
+But I can provide a possible fix for this using a Raspberry Pi Pico or some clone board with the RP2040 controller. 
+These parts can be found pretty cheaply and there are some very small variants that have fewer IO pins, but you only need GPIO0 - GPIO5.
+
+Once you have a Pico, you can install the necessary firmware using any computer like this: Hold the "BOOTSEL" button pressed while plugging 
+the board into your computer using a USB cable. The board will then show up as a USB storage device. You just copy the firmware (the .uf2 file) 
+into the root folder of this device and that installs the firmware. 
+
+[syncfixer.ino.zip](https://github.com/user-attachments/files/33513879/syncfixer.ino.zip)
+
+The Pico board can then be placed close the the STICdigitizer, possibly fixing it to the mainboard with some double-sided tape.
+
+Wiring the Pico to the STICdigitizer requires running a few wires as specified by this table and picture:
+
+Signal      | STICdigitizer location | Pi Pico pins 
+----------- | ---------------------- | ------------
+GND         | Pin 1                  | GND 
++5V         | Pin 20                 | VBUS
+CSYNC       | one side of R3         | GP0
+extra syncs | one side of R4         | GP1 - GP5
+
+<img width="379" height="708" alt="syncfix" src="https://github.com/user-attachments/assets/c8421996-be06-4448-b759-02d58dbd40fa" />
+
+All 5 pins GP1 - GP5 need to be connected together because a single pin is not powerful enough to pull the lumacode output sufficiently 
+down to create the necessary sync pulse. 5 pins together are not yet perfect, but probably good enough.
+
+
 ## Details on color encoding
 
 The Intellivision uses a 16-color palette so every pixel needs 4 bits to encode its color. This is done by two lumacode samples, the first encodes the two most significant bits, the second sample the two least significant bits. Assignment of colors to these indizes are given by this table:
