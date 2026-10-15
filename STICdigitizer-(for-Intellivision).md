@@ -40,7 +40,7 @@ Signal      | STICdigitizer location | Pi Pico pins
 GND         | Pin 1                  | GND 
 +5V         | Pin 20                 | VBUS
 CSYNC       | one side of R3         | GP0
-extra syncs | one side of R4         | GP1 - GP5
+LUMACODE    | one side of R4         | GP1 - GP5
 
 <img width="379" height="708" alt="syncfix" src="https://github.com/user-attachments/assets/c8421996-be06-4448-b759-02d58dbd40fa" />
 
