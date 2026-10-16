@@ -29,7 +29,7 @@ Once you have a Pico, you can install the necessary firmware using any computer 
 the board into your computer using a USB cable. The board will then show up as a USB storage device. You just copy the firmware (the .uf2 file) 
 into the root folder of this device and that installs the firmware. 
 
-[syncfixer.ino.zip](https://github.com/user-attachments/files/33513879/syncfixer.ino.zip)
+[syncfixer_1_0.zip](https://github.com/user-attachments/files/33532336/syncfixer_1_0.zip)
 
 The Pico board can then be placed close the the STICdigitizer, possibly fixing it to the mainboard with some double-sided tape.
 
@@ -39,8 +39,8 @@ Signal      | STICdigitizer location | Pi Pico pins
 ----------- | ---------------------- | ------------
 GND         | Pin 1                  | GND 
 +5V         | Pin 20                 | VBUS
-CSYNC       | one side of R3         | GP0
-LUMACODE    | one side of R4         | GP1 - GP5
+CSYNC       | denoted side of R3     | GP0
+LUMACODE    | denoted side of R4     | GP1 - GP5
 
 <img width="379" height="708" alt="syncfix" src="https://github.com/user-attachments/assets/c8421996-be06-4448-b759-02d58dbd40fa" />
 
