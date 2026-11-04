@@ -63,7 +63,7 @@ hue|lum: 0|1     |2     |3     |4     |5     |6     |7     |8     |9     |10    
  14|001c00|002900|0c3500|194300|275000|365f00|466f00|557f00|618a00|739c10|86af23|99c236|acd549|c2eb5f|d8ff75|f2ff8f
  15|110d00|1d1900|2a2600|373300|444000|535000|635f00|736f00|7f7b00|908c11|a39f24|b7b338|cac64b|dfdc60|f6f277|ffff91
 
-## Installation in the special 800XL SECAM (Rose).
+## Installation in the special 800XL SECAM.
 
 This machine is a very rare [french variant](https://www.atari800xl.eu/hardware/computers/secam-atari-800xl.html)
 of the 800XL which uses the equally rare FGTIA chip. Unfortunately the pinout is very different from the regular GTIA/CTIA, so installation is more involved.  You will need to solder the GTIAdigitizer on top of the FGTIA, but in a pretty unusual way.
