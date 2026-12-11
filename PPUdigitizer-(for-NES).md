@@ -48,6 +48,12 @@ If you prefer a solution where the PPUdigitzer can be removed again more easily,
 [Adrian Black's video](https://www.youtube.com/watch?v=w2LMjfoVHtE) on this topic. But here the installation process is more difficult as it
 requires desoldering the PPU first.
 
+## Extra palettes for the RGBtoHDMI
+
+The current software for the RGBtoHDMI comes with one palette for the NES. If you want to have more options, you can install these additional palettes from this archive:
+[rgbtohdmi-nes-palettes.zip](https://github.com/user-attachments/files/36216318/rgbtohdmi-nes-palettes.zip)
+Copy the files from the .ZIP directly onto the root directory of the SDcard holding the RGBtoHDMI software. The files should directly go into the palettes folder, as they are already organized that way.
+
 ## Details on color encoding
 
 For every pixel of the NES, the Lumacode signal contains 3 samples. With 4 luma levels per sample this gives 64 possible combinations that repesent an index in the NES palette. 
