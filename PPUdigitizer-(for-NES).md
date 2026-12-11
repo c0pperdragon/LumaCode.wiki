@@ -52,6 +52,7 @@ requires desoldering the PPU first.
 
 The current software for the RGBtoHDMI comes with one palette for the NES. If you want to have more options, you can install these additional palettes from this archive:
 [rgbtohdmi-nes-palettes.zip](https://github.com/user-attachments/files/36216318/rgbtohdmi-nes-palettes.zip)
+
 Copy the files from the .ZIP directly onto the root directory of the SDcard holding the RGBtoHDMI software. The files should directly go into the palettes folder, as they are already organized that way.
 
 ## Details on color encoding
